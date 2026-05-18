@@ -1,0 +1,30 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Folders
+.vscode/
+.idea/
+
+# Visual Studio
+.vs/
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# Dependency Folders
+node_modules/
+
+# Build Folders
+dist/
+build/
+
+# Netlify
+.netlify/
+
+# Temporary Files
+tmp/
+temp/

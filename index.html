@@ -1,0 +1,4329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لين | Leen — منسوجات طبيعية للبشرة الحساسة</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    :root {
+      --green-dark: #2e5d28;
+      --green-mid: #4a8040;
+      --green-soft: #7aac6d;
+      --green-pale: #c8dfc4;
+      --green-mist: #e8f2e5;
+      --cream: #f6f2eb;
+      --cream-deep: #ede8df;
+      --sand: #d9c9a8;
+      --text-dark: #1e2a1a;
+      --text-mid: #4a5544;
+      --text-light: #7a8a74;
+      --white: #ffffff;
+      --blush: #f0e6e0;
+      --radius-sm: 6px;
+      --radius-md: 14px;
+      --radius-lg: 28px;
+      --radius-xl: 50px;
+      --shadow-soft: 0 4px 24px rgba(46, 93, 40, 0.09);
+      --shadow-card: 0 8px 40px rgba(46, 93, 40, 0.12);
+      --shadow-hover: 0 16px 56px rgba(46, 93, 40, 0.18);
+      --transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+      --font-en-display: 'Cormorant Garamond', Georgia, serif;
+      --font-en-body: 'DM Sans', sans-serif;
+      --font-ar-display: 'Noto Naskh Arabic', serif;
+      --font-ar-body: 'Noto Naskh Arabic', sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--text-dark);
+      font-family: var(--font-ar-body);
+      font-size: 16px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: var(--font-en-body);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: var(--font-ar-display);
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-dark);
+    }
+
+    html[lang="en"] h1,
+    html[lang="en"] h2,
+    html[lang="en"] h3,
+    html[lang="en"] h4 {
+      font-family: var(--font-en-display);
+      font-weight: 600;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--green-mid);
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    html[lang="ar"] .section-label {
+      letter-spacing: 0.08em;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section {
+      padding: 96px 0;
+    }
+
+    .section-sm {
+      padding: 64px 0;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    /* ── HEADER ── */
+    #site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 18px 0;
+      transition: var(--transition);
+    }
+
+    #site-header.scrolled {
+      background: rgba(246, 242, 235, 0.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(46, 93, 40, 0.08);
+      padding: 12px 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-ar-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      flex-shrink: 0;
+    }
+
+    html[lang="en"] .nav-logo {
+      font-family: var(--font-en-display);
+      font-size: 1.7rem;
+    }
+
+    .nav-logo img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: contain;
+      background: var(--cream-deep);
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links a {
+      padding: 8px 14px;
+      border-radius: var(--radius-xl);
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-mid);
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--green-dark);
+      background: var(--green-mist);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: var(--radius-xl);
+      border: 1.5px solid var(--green-pale);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--green-dark);
+      background: var(--white);
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .lang-toggle:hover {
+      background: var(--green-mist);
+      border-color: var(--green-soft);
+    }
+
+    .btn-nav-cta {
+      padding: 9px 20px;
+      border-radius: var(--radius-xl);
+      background: var(--green-dark);
+      color: var(--white);
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-nav-cta:hover {
+      background: var(--green-mid);
+      transform: translateY(-1px);
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      z-index: 1001;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--green-dark);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .hamburger.open span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .hamburger.open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.open span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--cream);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      padding: 12px 32px;
+      border-radius: var(--radius-xl);
+      transition: var(--transition);
+    }
+
+    .mobile-menu a:hover {
+      background: var(--green-mist);
+      color: var(--green-dark);
+    }
+
+    /* ── BUTTONS ── */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 32px;
+      border-radius: var(--radius-xl);
+      background: var(--green-dark);
+      color: var(--white);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+      box-shadow: 0 4px 18px rgba(46, 93, 40, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--green-mid);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(46, 93, 40, 0.3);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 30px;
+      border-radius: var(--radius-xl);
+      border: 2px solid var(--green-dark);
+      color: var(--green-dark);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--green-dark);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 9px 22px;
+      font-size: 0.85rem;
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 32px;
+      border-radius: var(--radius-xl);
+      background: var(--white);
+      color: var(--green-dark);
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .btn-white:hover {
+      background: var(--cream);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 30px;
+      border-radius: var(--radius-xl);
+      border: 2px solid rgba(255, 255, 255, 0.5);
+      color: var(--white);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .btn-outline-white:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: white;
+    }
+
+    /* ── PAGES ── */
+    .page {
+      display: none;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 80px;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 60% at 80% 40%, rgba(200, 223, 196, 0.35) 0%, transparent 70%), radial-gradient(ellipse 50% 70% at 10% 80%, rgba(122, 172, 109, 0.12) 0%, transparent 60%), var(--cream);
+    }
+
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 500px;
+      height: 500px;
+      border-radius: 50% 30% 60% 40%;
+      background: rgba(200, 223, 196, 0.22);
+      transform: rotate(25deg);
+    }
+
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      bottom: -100px;
+      left: -60px;
+      width: 400px;
+      height: 400px;
+      border-radius: 60% 40% 30% 50%;
+      background: rgba(122, 172, 109, 0.1);
+      transform: rotate(-15deg);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 18px;
+      background: var(--green-mist);
+      border: 1px solid var(--green-pale);
+      border-radius: var(--radius-xl);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--green-dark);
+      margin-bottom: 28px;
+    }
+
+    .hero-badge::before {
+      content: '🌿';
+    }
+
+    .hero-h1 {
+      font-size: clamp(2.2rem, 4.5vw, 4rem);
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin-bottom: 24px;
+    }
+
+    .hero-h1 em {
+      font-style: normal;
+      color: var(--green-dark);
+      position: relative;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      max-width: 480px;
+      margin-bottom: 36px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-card-main {
+      width: 380px;
+      height: 420px;
+      border-radius: 40% 60% 60% 40% / 50% 40% 60% 50%;
+      background: linear-gradient(145deg, var(--green-mist) 0%, var(--green-pale) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      animation: floatHero 6s ease-in-out infinite;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    @keyframes floatHero {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      33% {
+        transform: translateY(-12px) rotate(1deg);
+      }
+
+      66% {
+        transform: translateY(-6px) rotate(-0.5deg);
+      }
+    }
+
+    .hero-card-main .hero-product-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-card-main .hero-product-emoji {
+      font-size: 7rem;
+    }
+
+    .hero-stat {
+      position: absolute;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 12px 18px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-stat-icon {
+      font-size: 1.4rem;
+    }
+
+    .hero-stat-text strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+
+    .hero-stat-text span {
+      font-size: 0.72rem;
+      color: var(--text-light);
+    }
+
+    .hero-stat:nth-child(2) {
+      top: 10%;
+      right: -5%;
+      animation: floatStat1 4s ease-in-out infinite;
+    }
+
+    .hero-stat:nth-child(3) {
+      bottom: 15%;
+      left: -8%;
+      animation: floatStat2 5s ease-in-out 1s infinite;
+    }
+
+    @keyframes floatStat1 {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-8px)
+      }
+    }
+
+    @keyframes floatStat2 {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(8px)
+      }
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-light);
+      font-size: 0.75rem;
+      animation: bounce 2s ease-in-out infinite;
+    }
+
+    .scroll-dot {
+      width: 28px;
+      height: 44px;
+      border: 2px solid var(--green-pale);
+      border-radius: 14px;
+      position: relative;
+    }
+
+    .scroll-dot::after {
+      content: '';
+      position: absolute;
+      top: 6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 8px;
+      background: var(--green-mid);
+      border-radius: 2px;
+      animation: scrollDot 2s ease-in-out infinite;
+    }
+
+    @keyframes scrollDot {
+      0% {
+        opacity: 1;
+        top: 6px
+      }
+
+      100% {
+        opacity: 0;
+        top: 22px
+      }
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateX(-50%) translateY(0)
+      }
+
+      50% {
+        transform: translateX(-50%) translateY(-6px)
+      }
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      padding: 28px 0;
+      background: var(--green-dark);
+      overflow: hidden;
+    }
+
+    .trust-inner {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--green-mist);
+      font-size: 0.88rem;
+      white-space: nowrap;
+    }
+
+    .trust-item span:first-child {
+      font-size: 1.1rem;
+    }
+
+    /* ── PROBLEM ── */
+    #problem {
+      background: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #problem::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: rgba(200, 223, 196, 0.15);
+    }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .problem-text h2 {
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+      margin-bottom: 20px;
+    }
+
+    .problem-text p {
+      color: var(--text-mid);
+      margin-bottom: 32px;
+    }
+
+    .problem-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .problem-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 16px 20px;
+      background: var(--blush);
+      border-radius: var(--radius-md);
+      border-left: 4px solid #c97a6a;
+      transition: var(--transition);
+    }
+
+    html[lang="ar"] .problem-item {
+      border-left: none;
+      border-right: 4px solid #c97a6a;
+    }
+
+    .problem-item:hover {
+      transform: translateX(-4px);
+    }
+
+    html[lang="ar"] .problem-item:hover {
+      transform: translateX(4px);
+    }
+
+    .problem-icon {
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .problem-item-text strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .problem-item-text span {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+    }
+
+    .problem-visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .problem-stat-card {
+      background: var(--cream);
+      border-radius: var(--radius-md);
+      padding: 28px 20px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .problem-stat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .problem-stat-card .big-num {
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .problem-stat-card p {
+      font-size: 0.82rem;
+      color: var(--text-light);
+    }
+
+    /* ── SOLUTION ── */
+    #solution {
+      background: linear-gradient(160deg, var(--green-mist) 0%, var(--cream) 100%);
+    }
+
+    .solution-header {
+      max-width: 640px;
+      margin: 0 auto 56px;
+    }
+
+    .solution-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .solution-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .solution-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--green-mid), var(--green-soft));
+    }
+
+    .solution-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .solution-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--green-mist);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      margin: 0 auto 20px;
+    }
+
+    .solution-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .solution-card p {
+      font-size: 0.88rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+    }
+
+    /* ── WHY ── */
+    #why {
+      background: var(--green-dark);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #why::after {
+      content: '';
+      position: absolute;
+      bottom: -120px;
+      right: -120px;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: rgba(122, 172, 109, 0.08);
+    }
+
+    #why .section-label {
+      color: var(--green-pale);
+    }
+
+    #why h2 {
+      color: var(--white);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 56px;
+    }
+
+    .why-card {
+      padding: 28px 22px;
+      border: 1px solid rgba(200, 223, 196, 0.15);
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+      position: relative;
+      z-index: 1;
+    }
+
+    .why-card:hover {
+      background: rgba(200, 223, 196, 0.08);
+      border-color: rgba(200, 223, 196, 0.35);
+      transform: translateY(-4px);
+    }
+
+    .why-num {
+      font-size: 2.5rem;
+      font-weight: 300;
+      color: var(--green-pale);
+      opacity: 0.4;
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .why-card h3 {
+      font-size: 1rem;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .why-card p {
+      font-size: 0.83rem;
+      color: rgba(255, 255, 255, 0.6);
+      line-height: 1.6;
+    }
+
+    /* ── PRODUCT CARD IMAGE STYLES ── */
+    .product-img-wrap {
+      position: relative;
+      height: 240px;
+      background: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .product-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+      display: block;
+    }
+
+    .product-card:hover .product-img {
+      transform: scale(1.06);
+    }
+
+    .product-emoji-fallback {
+      font-size: 5rem;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      display: none;
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 14px;
+      background: var(--green-dark);
+      color: var(--white);
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 4px 12px;
+      border-radius: var(--radius-xl);
+      z-index: 2;
+    }
+
+    html[lang="ar"] .product-tag {
+      right: 14px;
+    }
+
+    html[lang="en"] .product-tag {
+      left: 14px;
+    }
+
+    .product-colors-preview {
+      position: absolute;
+      bottom: 14px;
+      display: flex;
+      gap: 5px;
+      z-index: 2;
+    }
+
+    html[lang="ar"] .product-colors-preview {
+      right: 14px;
+    }
+
+    html[lang="en"] .product-colors-preview {
+      left: 14px;
+    }
+
+    .color-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .color-dot.active {
+      border-color: var(--green-dark);
+      transform: scale(1.2);
+    }
+
+    .color-dot:hover {
+      transform: scale(1.2);
+    }
+
+    .product-body {
+      padding: 20px 22px 24px;
+    }
+
+    .product-category {
+      font-size: 0.73rem;
+      color: var(--green-mid);
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .product-name {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .product-desc {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+      line-height: 1.6;
+      margin-bottom: 16px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .product-price {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    .product-price span {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-light);
+    }
+
+    .btn-order {
+      padding: 9px 20px;
+      border-radius: var(--radius-xl);
+      background: var(--green-dark);
+      color: var(--white);
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .btn-order:hover {
+      background: var(--green-mid);
+      transform: translateY(-1px);
+    }
+
+    /* ── PRODUCTS GRID ── */
+    #products-preview {
+      background: var(--white);
+    }
+
+    .products-grid-home {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 16px;
+    }
+
+    #products-page .products-grid {
+      padding: 0 0 96px;
+    }
+
+    .products-grid-full {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .product-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials {
+      background: var(--cream-deep);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 48px;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .testimonial-card::before {
+      content: '"';
+      position: absolute;
+      top: 16px;
+      font-size: 5rem;
+      line-height: 1;
+      color: var(--green-mist);
+      font-family: Georgia, serif;
+    }
+
+    html[lang="ar"] .testimonial-card::before {
+      right: 16px;
+      left: auto;
+      content: '"';
+    }
+
+    html[lang="en"] .testimonial-card::before {
+      left: 16px;
+      right: auto;
+      content: '"';
+    }
+
+    .testimonial-text {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 24px;
+      padding-top: 32px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .testimonial-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--green-mist);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .testimonial-info strong {
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    .testimonial-info span {
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+
+    .stars {
+      color: #f5a623;
+      font-size: 0.85rem;
+      margin-bottom: 2px;
+    }
+
+    /* ── CTA SECTION ── */
+    #cta-section {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 96px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #cta-section::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 300px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    #cta-section h2 {
+      color: var(--white);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      margin-bottom: 16px;
+    }
+
+    #cta-section p {
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 520px;
+      margin: 0 auto 36px;
+    }
+
+    .cta-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ── PAGE HERO ── */
+    .page-hero {
+      background: linear-gradient(160deg, var(--green-mist) 0%, var(--cream) 60%);
+      padding: 140px 0 72px;
+      text-align: center;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      margin-bottom: 16px;
+    }
+
+    .page-hero p {
+      color: var(--text-mid);
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    /* ── FILTER BAR ── */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 40px 0;
+    }
+
+    .filter-btn {
+      padding: 9px 22px;
+      border-radius: var(--radius-xl);
+      border: 1.5px solid var(--green-pale);
+      background: var(--white);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-mid);
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--green-dark);
+      border-color: var(--green-dark);
+      color: var(--white);
+    }
+
+    /* ── DETAIL PAGE IMAGE STYLES ── */
+    #detail-page {
+      padding-top: 90px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--text-mid);
+      padding: 10px 0 24px;
+      transition: var(--transition);
+    }
+
+    .back-btn:hover {
+      color: var(--green-dark);
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+      padding-bottom: 96px;
+    }
+
+    .detail-gallery {
+      position: sticky;
+      top: 100px;
+    }
+
+    .detail-main-img {
+      width: 100%;
+      aspect-ratio: 1;
+      background: var(--cream);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+    }
+
+    .detail-main-img .detail-product-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.5s ease;
+    }
+
+    .detail-main-img:hover .detail-product-img {
+      transform: scale(1.04);
+    }
+
+    .detail-main-img .detail-product-emoji {
+      font-size: 8rem;
+    }
+
+    .detail-thumbs {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .detail-thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: var(--radius-sm);
+      background: var(--cream-deep);
+      border: 2px solid transparent;
+      overflow: hidden;
+      cursor: pointer;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .detail-thumb.active {
+      border-color: var(--green-dark);
+    }
+
+    .detail-thumb:hover {
+      border-color: var(--green-soft);
+    }
+
+    .detail-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .detail-thumb-emoji {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+    }
+
+    .detail-breadcrumb {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-bottom: 12px;
+    }
+
+    .detail-breadcrumb span {
+      color: var(--green-dark);
+    }
+
+    .detail-name {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 12px;
+    }
+
+    .detail-rating {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+      color: var(--text-mid);
+    }
+
+    .detail-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .detail-price {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    .detail-price-sub {
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    .detail-section-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-mid);
+      margin-bottom: 12px;
+    }
+
+    .color-picker {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .color-swatch {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 3px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .color-swatch.active {
+      border-color: var(--green-dark);
+      transform: scale(1.12);
+    }
+
+    .color-swatch:hover {
+      transform: scale(1.12);
+    }
+
+    .color-swatch::after {
+      content: attr(data-name);
+      position: absolute;
+      bottom: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.65rem;
+      color: var(--text-light);
+      white-space: nowrap;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .color-swatch:hover::after {
+      opacity: 1;
+    }
+
+    .size-picker {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+
+    .size-btn {
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--cream-deep);
+      background: var(--white);
+      font-size: 0.85rem;
+      color: var(--text-mid);
+      transition: var(--transition);
+    }
+
+    .size-btn:hover,
+    .size-btn.active {
+      border-color: var(--green-dark);
+      color: var(--green-dark);
+    }
+
+    .qty-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      border: 1.5px solid var(--cream-deep);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .qty-btn {
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      background: var(--cream);
+      color: var(--text-dark);
+      transition: var(--transition);
+    }
+
+    .qty-btn:hover {
+      background: var(--green-mist);
+      color: var(--green-dark);
+    }
+
+    .qty-num {
+      width: 48px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .detail-cta-row {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .detail-cta-row .btn-primary {
+      flex: 1;
+      justify-content: center;
+    }
+
+    .detail-features {
+      border-top: 1px solid var(--cream-deep);
+      padding-top: 28px;
+    }
+
+    .feature-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .feature-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--text-mid);
+    }
+
+    .feature-row span:first-child {
+      font-size: 1rem;
+    }
+
+    /* ── ABOUT ── */
+    .about-story {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      padding: 80px 0;
+    }
+
+    .about-story h2 {
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+      margin-bottom: 20px;
+    }
+
+    .about-story p {
+      color: var(--text-mid);
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+
+    .about-visual-block {
+      background: var(--green-mist);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .about-stat-item {
+      text-align: center;
+    }
+
+    .about-stat-item .big {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    .about-stat-item p {
+      font-size: 0.85rem;
+      color: var(--text-mid);
+    }
+
+    .about-values {
+      background: var(--white);
+      padding: 80px 0;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 48px;
+    }
+
+    .value-card {
+      padding: 32px 24px;
+      border-radius: var(--radius-md);
+      background: var(--cream);
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .value-card:hover {
+      background: var(--green-mist);
+      transform: translateY(-4px);
+    }
+
+    .value-card .icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+
+    .value-card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .value-card p {
+      font-size: 0.83rem;
+      color: var(--text-mid);
+    }
+
+    .materials-section {
+      padding: 80px 0;
+      background: var(--cream-deep);
+    }
+
+    .material-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 48px;
+    }
+
+    .material-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      transition: var(--transition);
+    }
+
+    .material-card:hover {
+      box-shadow: var(--shadow-card);
+      transform: translateY(-4px);
+    }
+
+    .material-icon {
+      font-size: 2.4rem;
+      flex-shrink: 0;
+    }
+
+    .material-info h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .material-info p {
+      font-size: 0.85rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+    }
+
+    .material-badge {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 4px 12px;
+      border-radius: var(--radius-xl);
+      background: var(--green-mist);
+      font-size: 0.72rem;
+      color: var(--green-dark);
+      font-weight: 500;
+    }
+
+    /* ── CONTACT ── */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 64px;
+      padding: 80px 0;
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      margin-bottom: 16px;
+    }
+
+    .contact-info p {
+      color: var(--text-mid);
+      margin-bottom: 32px;
+      line-height: 1.8;
+    }
+
+    .contact-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-method {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 18px;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+    }
+
+    .contact-method:hover {
+      background: var(--green-mist);
+    }
+
+    .contact-method-icon {
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .contact-method-text strong {
+      display: block;
+      font-size: 0.88rem;
+    }
+
+    .contact-method-text span {
+      font-size: 0.8rem;
+      color: var(--text-mid);
+    }
+
+    .order-form-wrap {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .order-form-wrap h3 {
+      font-size: 1.3rem;
+      margin-bottom: 24px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: span 2;
+    }
+
+    .form-label {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-mid);
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+      padding: 12px 16px;
+      border: 1.5px solid var(--cream-deep);
+      border-radius: var(--radius-sm);
+      background: var(--cream);
+      color: var(--text-dark);
+      font-size: 0.9rem;
+      font-family: inherit;
+      transition: var(--transition);
+      outline: none;
+      width: 100%;
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      border-color: var(--green-soft);
+      background: var(--white);
+      box-shadow: 0 0 0 3px rgba(122, 172, 109, 0.12);
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+
+    .form-submit {
+      margin-top: 8px;
+    }
+
+    .success-msg {
+      display: none;
+      padding: 16px 20px;
+      background: var(--green-mist);
+      border: 1px solid var(--green-pale);
+      border-radius: var(--radius-md);
+      color: var(--green-dark);
+      font-size: 0.9rem;
+      margin-top: 16px;
+      text-align: center;
+    }
+
+    .success-msg.show {
+      display: block;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--text-dark);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 64px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 32px;
+    }
+
+    .footer-brand h3 {
+      color: var(--white);
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-brand p {
+      font-size: 0.83rem;
+      line-height: 1.7;
+      max-width: 280px;
+    }
+
+    .footer-col h4 {
+      color: var(--white);
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col li a {
+      font-size: 0.83rem;
+      transition: var(--transition);
+    }
+
+    .footer-col li a:hover {
+      color: var(--green-soft);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.78rem;
+    }
+
+    .footer-bottom a:hover {
+      color: var(--green-soft);
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    /* ── RTL / LTR ── */
+    html[dir="rtl"] .problem-item:hover {
+      transform: translateX(4px);
+    }
+
+    html[dir="ltr"] .problem-item:hover {
+      transform: translateX(-4px);
+    }
+
+    html[dir="ltr"] .problem-item {
+      border-left: 4px solid #c97a6a;
+      border-right: none;
+    }
+
+    .nav-links a[data-page].active-page {
+      color: var(--green-dark);
+      background: var(--green-mist);
+    }
+
+
+    @media (max-width: 1280px) {
+      .hero-card-main {
+        width: 340px;
+        height: 380px;
+      }
+
+      .hero-stat {
+        padding: 10px 15px;
+      }
+    }
+
+    @media (max-width: 1100px) {
+      .hero-content {
+        gap: 40px;
+      }
+
+      .hero-card-main {
+        width: 300px;
+        height: 340px;
+      }
+
+      .hero-stat {
+        padding: 9px 13px;
+      }
+
+      .hero-stat-text strong {
+        font-size: 0.88rem;
+      }
+
+      .hero-stat-text span {
+        font-size: 0.66rem;
+      }
+
+      .hero-stat-icon {
+        font-size: 1.2rem;
+      }
+
+      .nav-links a {
+        padding: 8px 11px;
+        font-size: 0.84rem;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .solution-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-story {
+        gap: 48px;
+      }
+
+      .about-story {
+        padding: 64px 0;
+      }
+
+      .contact-layout {
+        gap: 40px;
+      }
+
+      .detail-grid {
+        gap: 48px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero-stat {
+        display: none;
+      }
+
+      .hero-card-main {
+        width: 280px;
+        height: 310px;
+      }
+
+      .hero-content {
+        gap: 32px;
+      }
+
+      .nav-links {
+        gap: 0;
+      }
+
+      .nav-links a {
+        padding: 7px 9px;
+        font-size: 0.82rem;
+      }
+
+      .about-visual-block {
+        padding: 36px 28px;
+      }
+    }
+
+    @media (max-width: 768px) {
+
+      /* Global */
+      .section {
+        padding: 64px 0;
+      }
+
+      .section-sm {
+        padding: 48px 0;
+      }
+
+      .nav-links,
+      .btn-nav-cta {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .hero-content,
+      .problem-grid,
+      .about-story,
+      .contact-layout,
+      .detail-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .grid-2,
+      .grid-3,
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .hero-card-main {
+        width: 240px;
+        height: 265px;
+      }
+
+      .hero-stat {
+        display: none;
+      }
+
+      .hero-desc {
+        max-width: 100%;
+        font-size: 0.98rem;
+      }
+
+      .hero-badge {
+        font-size: 0.76rem;
+      }
+
+      #hero {
+        min-height: auto;
+        padding: 100px 0 64px;
+      }
+
+      .scroll-indicator {
+        display: none;
+      }
+
+      .problem-visual {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .problem-stat-card {
+        padding: 22px 16px;
+      }
+
+      .problem-stat-card .big-num {
+        font-size: 2.2rem;
+      }
+
+      .solution-cards,
+      .products-grid-home,
+      .products-grid-full {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .why-card {
+        padding: 20px 16px;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+      .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+        padding-bottom: 36px;
+      }
+
+      .footer-brand p {
+        max-width: 100%;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-group.full {
+        grid-column: span 1;
+      }
+
+      .detail-gallery {
+        position: relative;
+        top: 0;
+      }
+
+      .detail-grid {
+        padding-bottom: 64px;
+      }
+
+      .detail-thumbs {
+        gap: 10px;
+      }
+
+      .about-story {
+        padding: 64px 0 40px;
+      }
+
+      .material-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .page-hero {
+        padding: 120px 0 56px;
+      }
+
+      .about-visual-block {
+        padding: 32px 24px;
+      }
+
+      .about-values {
+        padding: 56px 0;
+      }
+
+      .materials-section {
+        padding: 56px 0;
+      }
+
+      .trust-inner {
+        gap: 20px 36px;
+      }
+
+      .trust-item {
+        font-size: 0.84rem;
+      }
+
+      #cta-section {
+        padding: 72px 0;
+      }
+
+      .order-form-wrap {
+        padding: 32px 24px;
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .product-img-wrap {
+        height: 210px;
+      }
+
+      .filter-bar {
+        gap: 8px;
+        margin: 28px 0;
+      }
+
+      .filter-btn {
+        padding: 8px 18px;
+        font-size: 0.82rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .page-hero {
+        padding: 108px 0 48px;
+      }
+
+      .hero-card-main {
+        width: 210px;
+        height: 235px;
+      }
+
+      .hero-badge {
+        font-size: 0.72rem;
+        padding: 5px 12px;
+        margin-bottom: 20px;
+      }
+
+      .hero-desc {
+        font-size: 0.92rem;
+        margin-bottom: 28px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .hero-actions .btn-primary,
+      .hero-actions .btn-outline {
+        width: 100%;
+        justify-content: center;
+      }
+
+      #hero {
+        padding: 90px 0 56px;
+      }
+
+      .solution-cards,
+      .products-grid-home,
+      .products-grid-full {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      /* Product images */
+      .product-img-wrap {
+        height: 200px;
+      }
+
+      .product-body {
+        padding: 16px 18px 20px;
+      }
+
+      .problem-visual {
+        gap: 12px;
+      }
+
+      .problem-stat-card .big-num {
+        font-size: 2rem;
+      }
+
+      .problem-stat-card {
+        padding: 18px 12px;
+      }
+
+      .problem-item {
+        padding: 13px 14px;
+        gap: 12px;
+      }
+
+      .trust-bar {
+        padding: 20px 0;
+      }
+
+      .trust-inner {
+        gap: 14px 28px;
+      }
+
+      .trust-item {
+        font-size: 0.8rem;
+      }
+
+      .cta-actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .cta-actions .btn-white,
+      .cta-actions .btn-outline-white {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+      }
+
+      #cta-section {
+        padding: 56px 0;
+      }
+
+      .why-num {
+        font-size: 2rem;
+      }
+
+      .why-card {
+        padding: 18px 16px;
+      }
+
+      .why-grid {
+        margin-top: 36px;
+        gap: 12px;
+      }
+
+      .solution-card {
+        padding: 26px 20px;
+      }
+
+      .solution-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 1.6rem;
+        margin-bottom: 16px;
+      }
+
+      .testimonial-card {
+        padding: 24px 20px;
+      }
+
+      .about-visual-block {
+        padding: 24px 18px;
+        gap: 18px;
+      }
+
+      .about-stat-item .big {
+        font-size: 2rem;
+      }
+
+      .about-values {
+        padding: 48px 0;
+      }
+
+      .materials-section {
+        padding: 48px 0;
+      }
+
+      .material-card {
+        padding: 24px 20px;
+        gap: 16px;
+      }
+
+      .material-icon {
+        font-size: 2rem;
+      }
+
+      .detail-thumb {
+        width: 56px;
+        height: 56px;
+      }
+
+      .detail-thumb-emoji {
+        font-size: 1.5rem;
+      }
+
+      .detail-price {
+        font-size: 1.7rem;
+      }
+
+      .detail-cta-row {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .detail-cta-row .btn-primary {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .detail-grid {
+        padding-bottom: 48px;
+      }
+
+      .order-form-wrap {
+        padding: 20px 16px;
+        border-radius: var(--radius-md);
+      }
+
+      .order-form-wrap h3 {
+        font-size: 1.15rem;
+        margin-bottom: 20px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        align-items: center;
+        text-align: center;
+      }
+
+      footer {
+        padding: 48px 0 24px;
+      }
+
+      .nav-logo img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .nav-logo {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        min-height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+
+      .lang-toggle {
+        padding: 7px 12px;
+        font-size: 0.78rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-visual {
+        overflow: hidden;
+        border-radius: var(--radius-lg);
+        max-height: 280px;
+        width: 100%;
+      }
+
+      .hero-card-main {
+        border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-visual {
+        max-height: 240px;
+      }
+
+      .hero-card-main {
+        width: 200px;
+        height: 220px;
+      }
+    }
+
+    @media (max-width: 375px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .hero-card-main {
+        width: 190px;
+        height: 215px;
+      }
+
+      .hero-badge {
+        font-size: 0.68rem;
+        padding: 5px 10px;
+      }
+
+      .solution-card {
+        padding: 22px 16px;
+      }
+
+      .solution-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.4rem;
+      }
+
+      .solution-card h3 {
+        font-size: 1rem;
+      }
+
+      .why-card {
+        padding: 16px 14px;
+      }
+
+      .why-num {
+        font-size: 1.8rem;
+      }
+
+      .testimonial-card {
+        padding: 20px 16px;
+      }
+
+      .testimonial-text {
+        font-size: 0.88rem;
+      }
+
+      .problem-stat-card .big-num {
+        font-size: 1.8rem;
+      }
+
+      .problem-stat-card p {
+        font-size: 0.76rem;
+      }
+
+      .trust-item {
+        font-size: 0.76rem;
+        gap: 7px;
+      }
+
+      .trust-inner {
+        gap: 12px 22px;
+      }
+
+      .detail-thumb {
+        width: 50px;
+        height: 50px;
+      }
+
+      .detail-price {
+        font-size: 1.5rem;
+      }
+
+      .material-card {
+        flex-direction: column;
+        gap: 12px;
+        padding: 20px 16px;
+      }
+
+      .material-icon {
+        font-size: 1.8rem;
+      }
+
+      .about-stat-item .big {
+        font-size: 1.8rem;
+      }
+
+      .mobile-menu a {
+        font-size: 1.25rem;
+      }
+
+      .nav-logo img {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        min-height: 36px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+
+      .nav-logo {
+        overflow: hidden;
+        font-size: 1.25rem;
+      }
+
+      .order-form-wrap {
+        padding: 18px 14px;
+      }
+
+      .value-card {
+        padding: 24px 16px;
+      }
+
+      .value-card .icon {
+        font-size: 1.7rem;
+        margin-bottom: 12px;
+      }
+    }
+
+    #video-stories {
+      background: var(--text-dark);
+      position: relative;
+      overflow: hidden;
+      padding: 88px 0 72px;
+    }
+
+    #video-stories::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 55% 60% at 15% 55%, rgba(74, 128, 64, .13) 0%, transparent 65%),
+        radial-gradient(ellipse 40% 50% at 85% 30%, rgba(200, 223, 196, .06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    #video-stories .section-label {
+      color: var(--green-pale);
+    }
+
+    #video-stories .vs-heading {
+      color: var(--white);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+    }
+
+    #video-stories .vs-subtext {
+      color: rgba(255, 255, 255, .55);
+      font-size: .95rem;
+      margin-top: 10px;
+    }
+
+    .vs-outer {
+      position: relative;
+      margin-top: 48px;
+    }
+
+    .vs-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      padding: 10px 2px 18px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      cursor: grab;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    .vs-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .vs-track.is-dragging {
+      cursor: grabbing;
+      scroll-behavior: auto;
+    }
+
+    .vs-card {
+      flex: 0 0 260px;
+      height: 390px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      background: #111;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, .45);
+      transition: transform .35s cubic-bezier(.25, .8, .25, 1),
+        box-shadow .35s cubic-bezier(.25, .8, .25, 1);
+      will-change: transform;
+    }
+
+    .vs-card:hover {
+      transform: translateY(-7px) scale(1.025);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, .6);
+    }
+
+    .vs-card video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+
+    .vs-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top,
+          rgba(0, 0, 0, .75) 0%,
+          rgba(0, 0, 0, .18) 42%,
+          rgba(0, 0, 0, 0) 68%);
+      pointer-events: none;
+    }
+
+    .vs-info {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 18px 16px;
+      pointer-events: none;
+    }
+
+    .vs-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      background: rgba(255, 255, 255, .12);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: var(--radius-xl);
+      font-size: .7rem;
+      color: rgba(255, 255, 255, .88);
+      margin-bottom: 7px;
+      font-weight: 500;
+    }
+
+    .vs-title {
+      font-family: var(--font-ar-display);
+      font-size: .95rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.3;
+      margin-bottom: 3px;
+    }
+
+    html[lang="en"] .vs-title {
+      font-family: var(--font-en-display);
+    }
+
+    .vs-sub {
+      font-size: .75rem;
+      color: rgba(255, 255, 255, .58);
+    }
+
+    .vs-mute {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, .45);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, .14);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .82rem;
+      cursor: pointer;
+      transition: background .2s;
+      z-index: 4;
+      pointer-events: all;
+      line-height: 1;
+    }
+
+    html[dir="rtl"] .vs-mute {
+      right: auto;
+      left: 12px;
+    }
+
+    .vs-mute:hover {
+      background: rgba(0, 0, 0, .72);
+    }
+
+    .vs-paused-icon {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .25s;
+      z-index: 3;
+    }
+
+    .vs-card.vs-paused .vs-paused-icon {
+      opacity: 1;
+    }
+
+    .vs-paused-icon::after {
+      content: '';
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 255, 255, .18);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, .3);
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='white'/%3E%3C/svg%3E") no-repeat center;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='white'/%3E%3C/svg%3E") no-repeat center;
+      background: rgba(255, 255, 255, .85);
+    }
+
+    .vs-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(calc(-50% - 4px));
+      z-index: 10;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .1);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(255, 255, 255, .2);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .vs-btn:hover:not(:disabled) {
+      background: var(--green-mid);
+      border-color: var(--green-mid);
+      transform: translateY(calc(-50% - 4px)) scale(1.08);
+    }
+
+    .vs-btn:disabled {
+      opacity: .25;
+      cursor: default;
+      pointer-events: none;
+    }
+
+    .vs-btn-prev {
+      left: -23px;
+    }
+
+    .vs-btn-next {
+      right: -23px;
+    }
+
+    html[dir="rtl"] .vs-btn-prev {
+      left: auto;
+      right: -23px;
+    }
+
+    html[dir="rtl"] .vs-btn-next {
+      right: auto;
+      left: -23px;
+    }
+
+    .vs-btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .vs-dots {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 28px;
+    }
+
+    .vs-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, .22);
+      transition: width .3s ease, background .3s ease;
+      cursor: pointer;
+      padding: 0;
+      border: none;
+    }
+
+    .vs-dot.active {
+      width: 26px;
+      background: var(--green-soft);
+    }
+
+    @media (max-width: 1024px) {
+      .vs-card {
+        flex: 0 0 238px;
+        height: 355px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      #video-stories {
+        padding: 60px 0 52px;
+      }
+
+      .vs-outer {
+        margin-top: 36px;
+      }
+
+      .vs-btn {
+        display: none;
+      }
+
+      .vs-track {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 6px;
+        gap: 16px;
+      }
+
+      .vs-card {
+        flex: 0 0 210px;
+        height: 316px;
+        scroll-snap-align: start;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .vs-card {
+        flex: 0 0 185px;
+        height: 276px;
+      }
+
+      .vs-title {
+        font-size: .88rem;
+      }
+
+      .vs-tag {
+        font-size: .66rem;
+      }
+    }
+
+    @media (max-width: 375px) {
+      .vs-card {
+        flex: 0 0 168px;
+        height: 252px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header id="site-header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a href="#" class="nav-logo" onclick="showPage('home'); return false;">
+          <img src="Images/Nav Logo.jpeg" alt="Leen Logo" onerror="this.style.display='none'" />
+          <span data-ar="لين" data-en="Leen">لين</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#" data-page="home" onclick="showPage('home'); return false;" data-ar="الرئيسية"
+              data-en="Home">الرئيسية</a></li>
+          <li><a href="#" data-page="products" onclick="showPage('products'); return false;" data-ar="المنتجات"
+              data-en="Products">المنتجات</a></li>
+          <li><a href="#" data-page="about" onclick="showPage('about'); return false;" data-ar="من نحن"
+              data-en="About">من نحن</a></li>
+          <li><a href="#" data-page="contact" onclick="showPage('contact'); return false;" data-ar="اطلب الآن"
+              data-en="Order Now">اطلب الآن</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="lang-toggle" onclick="toggleLang()" id="lang-btn">
+            <span>🌐</span><span id="lang-label">English</span>
+          </button>
+          <a href="#" class="btn-nav-cta" data-ar="اطلب الآن" data-en="Order Now"
+            onclick="showPage('contact'); return false;">اطلب الآن</a>
+          <button class="hamburger" id="hamburger"
+            onclick="toggleMenu()"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#" onclick="showPage('home'); toggleMenu(); return false;" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+    <a href="#" onclick="showPage('products'); toggleMenu(); return false;" data-ar="المنتجات"
+      data-en="Products">المنتجات</a>
+    <a href="#" onclick="showPage('about'); toggleMenu(); return false;" data-ar="من نحن" data-en="About">من نحن</a>
+    <a href="#" onclick="showPage('contact'); toggleMenu(); return false;" data-ar="اطلب الآن" data-en="Order Now">اطلب
+      الآن</a>
+    <button class="btn-primary" onclick="toggleLang(); toggleMenu();" style="justify-content:center;">
+      <span>🌐</span> <span id="lang-label-mobile">English</span>
+    </button>
+  </div>
+
+  <!-- HOME PAGE -->
+  <div id="home-page" class="page active">
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="hero-badge" data-ar="مصنوع في مصر للبشرة الحساسة" data-en="Made in Egypt for Sensitive Skin">
+              مصنوع في مصر للبشرة الحساسة</div>
+            <h1 class="hero-h1">
+              <span data-ar="ارتدِ الراحة،" data-en="Wear Comfort,">ارتدِ الراحة،</span><br />
+              <em data-ar="احمِ بشرتك" data-en="Protect Your Skin">احمِ بشرتك</em><br />
+            </h1>
+            <p class="hero-desc"
+              data-ar="منسوجات لين مصنوعة من القطن الطبيعي وألياف الموز المعاد تدويرها — ناعمة، خالية من المواد الكيميائية، وصممت خصيصاً للبشرة الحساسة والمصابة بالأكزيما."
+              data-en="Leen textiles are crafted from natural cotton and recycled banana fibers — soft, chemical-free, and designed specifically for sensitive and eczema-prone skin.">
+              منسوجات لين مصنوعة من القطن الطبيعي وألياف الموز المعاد تدويرها — ناعمة، خالية من المواد الكيميائية، وصممت
+              خصيصاً للبشرة الحساسة والمصابة بالأكزيما.</p>
+            <div class="hero-actions">
+              <a href="#" class="btn-primary" onclick="showPage('products'); return false;" data-ar="تصفح المنتجات"
+                data-en="Browse Products">تصفح المنتجات</a>
+              <a href="#" class="btn-outline" onclick="showPage('about'); return false;" data-ar="اعرف أكثر"
+                data-en="Learn More">اعرف أكثر</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card-main">
+              <img src="Images/Main Logo.jpeg" class="hero-product-emoji"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+        <span data-ar="اسحب للأسفل" data-en="Scroll Down">اسحب للأسفل</span>
+      </div>
+    </section>
+
+    <div class="trust-bar">
+      <div class="container">
+        <div class="trust-inner">
+          <div class="trust-item"><span>🌿</span><span data-ar="قطن طبيعي 100%" data-en="100% Natural Cotton">قطن طبيعي
+              100%</span></div>
+          <div class="trust-item"><span>🚫</span><span data-ar="خالٍ من المواد الكيميائية" data-en="Chemical-Free">خالٍ
+              من المواد الكيميائية</span></div>
+          <div class="trust-item"><span>♻️</span><span data-ar="ألياف موز معاد تدويرها"
+              data-en="Recycled Banana Fibers">ألياف موز معاد تدويرها</span></div>
+          <div class="trust-item"><span>💚</span><span data-ar="آمن للأكزيما" data-en="Eczema-Safe">آمن للأكزيما</span>
+          </div>
+          <div class="trust-item"><span>🚚</span><span data-ar="توصيل لجميع المحافظات"
+              data-en="Nationwide Delivery">توصيل لجميع المحافظات</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="problem" class="section">
+      <div class="container">
+        <div class="problem-grid">
+          <div class="problem-text reveal">
+            <span class="section-label" data-ar="المشكلة" data-en="The Problem">المشكلة</span>
+            <h2 data-ar="الأكزيما تؤثر على كل جانب من جوانب حياتك" data-en="Eczema Affects Every Aspect of Your Life">
+              الأكزيما تؤثر على كل جانب من جوانب حياتك</h2>
+            <p data-ar="يعاني ملايين المصريين من الأكزيما يومياً، وتزيد الملابس والمنسوجات العادية الأعراض سوءاً بدلاً من تخفيفها."
+              data-en="Millions of Egyptians suffer from eczema daily, and ordinary clothing and textiles worsen symptoms rather than relieving them.">
+              يعاني ملايين المصريين من الأكزيما يومياً، وتزيد الملابس والمنسوجات العادية الأعراض سوءاً بدلاً من تخفيفها.
+            </p>
+            <div class="problem-list">
+              <div class="problem-item"><span class="problem-icon">🔴</span>
+                <div class="problem-item-text"><strong data-ar="حكة شديدة ومستمرة"
+                    data-en="Severe, Persistent Itching">حكة شديدة ومستمرة</strong><span
+                    data-ar="تسبب خدشاً يزيد الالتهاب ويُفاقم الحالة"
+                    data-en="Causes scratching that worsens inflammation">تسبب خدشاً يزيد الالتهاب ويُفاقم الحالة</span>
+                </div>
+              </div>
+              <div class="problem-item"><span class="problem-icon">🔴</span>
+                <div class="problem-item-text"><strong data-ar="التهاب وتهيج الجلد"
+                    data-en="Skin Inflammation & Irritation">التهاب وتهيج الجلد</strong><span
+                    data-ar="احمرار ووذمة تجعل اللمس مؤلماً" data-en="Redness and swelling making touch painful">احمرار
+                    ووذمة تجعل اللمس مؤلماً</span></div>
+              </div>
+              <div class="problem-item"><span class="problem-icon">🔴</span>
+                <div class="problem-item-text"><strong data-ar="تلف الجلد وجفافه" data-en="Skin Damage & Dryness">تلف
+                    الجلد وجفافه</strong><span data-ar="شقوق ونزيف وتقشر مزمن"
+                    data-en="Cracking, bleeding and chronic flaking">شقوق ونزيف وتقشر مزمن</span></div>
+              </div>
+              <div class="problem-item"><span class="problem-icon">🔴</span>
+                <div class="problem-item-text"><strong data-ar="اضطرابات النوم" data-en="Sleep Disturbances">اضطرابات
+                    النوم</strong><span data-ar="الحكة الليلية تحرم المرضى من نوم هادئ"
+                    data-en="Nighttime itching deprives patients of restful sleep">الحكة الليلية تحرم المرضى من نوم
+                    هادئ</span></div>
+              </div>
+              <div class="problem-item"><span class="problem-icon">🔴</span>
+                <div class="problem-item-text"><strong data-ar="التأثير النفسي" data-en="Psychological Impact">التأثير
+                    النفسي</strong><span data-ar="قلق واكتئاب وانسحاب اجتماعي"
+                    data-en="Anxiety, depression and social withdrawal">قلق واكتئاب وانسحاب اجتماعي</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-visual reveal reveal-delay-2">
+            <div class="problem-stat-card">
+              <div class="big-num">20%</div>
+              <p data-ar="من الأطفال في مصر يعانون من الأكزيما" data-en="of children in Egypt suffer from eczema">من
+                الأطفال في مصر يعانون من الأكزيما</p>
+            </div>
+            <div class="problem-stat-card">
+              <div class="big-num">3x</div>
+              <p data-ar="تزداد الأعراض مع الملابس الصناعية" data-en="worse symptoms with synthetic clothing">تزداد
+                الأعراض مع الملابس الصناعية</p>
+            </div>
+            <div class="problem-stat-card">
+              <div class="big-num">70%</div>
+              <p data-ar="من المرضى يعانون من اضطرابات النوم" data-en="of patients experience sleep disorders">من المرضى
+                يعانون من اضطرابات النوم</p>
+            </div>
+            <div class="problem-stat-card">
+              <div class="big-num">5M+</div>
+              <p data-ar="مصري يعاني من الأكزيما" data-en="Egyptians affected by eczema">مصري يعاني من الأكزيما</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="section">
+      <div class="container">
+        <div class="solution-header text-center reveal">
+          <span class="section-label" data-ar="الحل" data-en="The Solution">الحل</span>
+          <h2 data-ar="منسوجات لين — الطبيعة في كل خيط" data-en="Leen Textiles — Nature in Every Thread">منسوجات لين —
+            الطبيعة في كل خيط</h2>
+          <p style="color:var(--text-mid);margin-top:12px;"
+            data-ar="صنعنا منتجاتنا من أنعم الخامات الطبيعية لتوفر راحة حقيقية لبشرتك الحساسة"
+            data-en="We crafted our products from the softest natural materials to provide genuine comfort for your sensitive skin">
+            صنعنا منتجاتنا من أنعم الخامات الطبيعية لتوفر راحة حقيقية لبشرتك الحساسة</p>
+        </div>
+        <div class="solution-cards">
+          <div class="solution-card reveal reveal-delay-1">
+            <div class="solution-icon">🌿</div>
+            <h3 data-ar="قطن طبيعي 100%" data-en="100% Natural Cotton">قطن طبيعي 100%</h3>
+            <p data-ar="خيوط قطنية نقية بدون إضافات كيميائية، ناعمة على البشرة وتسمح بمرور الهواء بحرية"
+              data-en="Pure cotton threads without chemical additives, soft on skin and allowing free air circulation">
+              خيوط قطنية نقية بدون إضافات كيميائية، ناعمة على البشرة وتسمح بمرور الهواء بحرية</p>
+          </div>
+          <div class="solution-card reveal reveal-delay-2">
+            <div class="solution-icon">♻️</div>
+            <h3 data-ar="ألياف الموز المعاد تدويرها" data-en="Recycled Banana Fibers">ألياف الموز المعاد تدويرها</h3>
+            <p data-ar="ألياف نباتية فائقة النعومة ومضادة للبكتيريا بطبيعتها"
+              data-en="Ultra-soft natural plant fibers with inherent antibacterial properties">ألياف نباتية فائقة
+              النعومة ومضادة للبكتيريا بطبيعتها</p>
+          </div>
+          <div class="solution-card reveal reveal-delay-3">
+            <div class="solution-icon">🛡️</div>
+            <h3 data-ar="خالٍ من المواد الضارة" data-en="Free from Harmful Substances">خالٍ من المواد الضارة</h3>
+            <p data-ar="لا أصباغ كيميائية، لا مواد حافظة، لا صبغات مهيجة"
+              data-en="No chemical dyes, no preservatives, no irritating pigments">لا أصباغ كيميائية، لا مواد حافظة، لا
+              صبغات مهيجة</p>
+          </div>
+          <div class="solution-card reveal reveal-delay-1">
+            <div class="solution-icon">💨</div>
+            <h3 data-ar="قماش متنفس" data-en="Breathable Fabric">قماش متنفس</h3>
+            <p data-ar="نسيج خاص يسمح بتبادل الهواء ويمنع تراكم الرطوبة"
+              data-en="Special weave allowing air exchange and preventing moisture buildup">نسيج خاص يسمح بتبادل الهواء
+              ويمنع تراكم الرطوبة</p>
+          </div>
+          <div class="solution-card reveal reveal-delay-2">
+            <div class="solution-icon">🌡️</div>
+            <h3 data-ar="ينظم درجة الحرارة" data-en="Temperature Regulating">ينظم درجة الحرارة</h3>
+            <p data-ar="يحافظ على برودة الجسم صيفاً ودفئه شتاءً" data-en="Keeps body cool in summer and warm in winter">
+              يحافظ على برودة الجسم صيفاً ودفئه شتاءً</p>
+          </div>
+          <div class="solution-card reveal reveal-delay-3">
+            <div class="solution-icon">😴</div>
+            <h3 data-ar="نوم هادئ بلا حكة" data-en="Peaceful Sleep, No Itching">نوم هادئ بلا حكة</h3>
+            <p data-ar="أكياس الوسادة والملاءات تقلل الاحتكاك الليلي وتوفر نوماً عميقاً هادئاً"
+              data-en="Our pillowcases reduce nighttime friction and provide deep, peaceful sleep">أكياس الوسادة
+              والملاءات تقلل الاحتكاك الليلي وتوفر نوماً عميقاً هادئاً</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label" data-ar="لماذا لين؟" data-en="Why Leen?">لماذا لين؟</span>
+          <h2 data-ar="ليست مجرد ملابس — إنها رعاية صحية" data-en="Not Just Clothing — It's Healthcare">ليست مجرد ملابس
+            — إنها رعاية صحية</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal reveal-delay-1">
+            <div class="why-num">01</div>
+            <h3 data-ar="مصممة طبياً" data-en="Medically Designed">مصممة طبياً</h3>
+            <p data-ar="طورنا منتجاتنا بالتعاون مع متخصصين في أمراض الجلد"
+              data-en="Developed with dermatology specialists">طورنا منتجاتنا بالتعاون مع متخصصين في أمراض الجلد</p>
+          </div>
+          <div class="why-card reveal reveal-delay-2">
+            <div class="why-num">02</div>
+            <h3 data-ar="صنع في مصر" data-en="Made in Egypt">صنع في مصر</h3>
+            <p data-ar="منتجات مصرية الصنع تضمن الجودة والسيطرة على كل مرحلة"
+              data-en="Made in Egypt, ensuring quality at every production stage">منتجات مصرية الصنع تضمن الجودة
+              والسيطرة على كل مرحلة</p>
+          </div>
+          <div class="why-card reveal reveal-delay-3">
+            <div class="why-num">03</div>
+            <h3 data-ar="صديق للبيئة" data-en="Eco-Friendly">صديق للبيئة</h3>
+            <p data-ar="ألياف معاد تدويرها وممارسات إنتاج مستدامة" data-en="Recycled fibers and sustainable production">
+              ألياف معاد تدويرها وممارسات إنتاج مستدامة</p>
+          </div>
+          <div class="why-card reveal reveal-delay-4">
+            <div class="why-num">04</div>
+            <h3 data-ar="أسعار معقولة" data-en="Affordable Prices">أسعار معقولة</h3>
+            <p data-ar="أسعار تناسب جميع الفئات لأن الرعاية الصحية حق للجميع"
+              data-en="Prices for everyone because healthcare is a right">أسعار تناسب جميع الفئات لأن الرعاية الصحية حق
+              للجميع</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products-preview" class="section">
+      <div class="container">
+        <div class="text-center reveal" style="margin-bottom:48px;">
+          <span class="section-label" data-ar="منتجاتنا" data-en="Our Products">منتجاتنا</span>
+          <h2 data-ar="مجموعة لين للعناية بالبشرة الحساسة" data-en="Leen Collection for Sensitive Skin Care">مجموعة لين
+            للعناية بالبشرة الحساسة</h2>
+          <p style="color:var(--text-mid);margin-top:12px;max-width:520px;margin-left:auto;margin-right:auto;"
+            data-ar="خمسة منتجات متكاملة لحماية كل جزء من جسمك"
+            data-en="Five complementary products to protect every part of your body">خمسة منتجات متكاملة لحماية كل جزء
+            من جسمك</p>
+        </div>
+        <div class="products-grid-home" id="home-products-grid"></div>
+        <div class="text-center" style="margin-top:40px;">
+          <a href="#" class="btn-primary" onclick="showPage('products'); return false;" data-ar="عرض جميع المنتجات"
+            data-en="View All Products">عرض جميع المنتجات</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="text-center reveal" style="margin-bottom:0;">
+          <span class="section-label" data-ar="آراء عملائنا" data-en="Customer Reviews">آراء عملائنا</span>
+          <h2 data-ar="قصص نجاح حقيقية" data-en="Real Success Stories">قصص نجاح حقيقية</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal reveal-delay-1">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text"
+              data-ar="منذ استخدمت تيشرت لين، تحسنت حالة ابنتي بشكل ملحوظ. الحكة قلت بشكل كبير ونامت أخيراً نوماً هادئاً."
+              data-en="Since using Leen's shirt, my daughter's condition improved noticeably. Itching decreased and she finally slept peacefully.">
+              منذ استخدمت تيشرت لين، تحسنت حالة ابنتي بشكل ملحوظ. الحكة قلت بشكل كبير ونامت أخيراً نوماً هادئاً.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">👩</div>
+              <div class="testimonial-info"><strong data-ar="منى أحمد" data-en="Mona Ahmed">منى أحمد</strong><span
+                  data-ar="مدينة السادات" data-en="Sadat City">مدينة السادات</div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-2">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text"
+              data-ar="بعد ما جربت كيس الوسادة، فرق واضح جداً. الجزء من وشي اللي بيتلامس مع الوسادة بقى أحسن بكتير."
+              data-en="After trying the pillowcase, there's a clear difference. The part of my face that touches the pillow got much better.">
+              بعد ما جربت كيس الوسادة، فرق واضح جداً. الجزء من وشي اللي بيتلامس مع الوسادة بقى أحسن بكتير.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">👨</div>
+              <div class="testimonial-info"><strong data-ar="محمد السيد" data-en="Mohamed ElSayed">محمد
+                  السيد</strong><span data-ar="دمنهور، البحيرة" data-en="Damanhour, Beheira">دمنهور، البحيرة</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-3">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text"
+              data-ar="الجوارب دي غيرت حياتي. دلوقتي أقدر أمشي براحة وما فيش حرجة. جودة ممتازة وسعر معقول جداً."
+              data-en="These socks changed my life. Now I can walk comfortably without irritation. Excellent quality, very reasonable price.">
+              الجوارب دي غيرت حياتي. دلوقتي أقدر أمشي براحة وما فيش حرجة. جودة ممتازة وسعر معقول جداً.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">👩</div>
+              <div class="testimonial-info"><strong data-ar="هبة عبد الرحمن" data-en="Heba Abdelrahman">هبة عبد
+                  الرحمن</strong><span data-ar="طنطا، الغربية" data-en="Tanta, Gharbia">طنطا، الغربية</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video-stories">
+      <div class="container">
+
+        <div class="text-center reveal" style="margin-bottom:0">
+          <span class="section-label" data-ar="لين في حياتك" data-en="Leen in Your Life">لين في حياتك</span>
+          <h2 class="vs-heading" data-ar="شاهد الفرق بنفسك" data-en="See the Difference Yourself">شاهد الفرق بنفسك</h2>
+          <p class="vs-subtext" data-ar="" data-en="">
+          </p>
+        </div>
+
+        <div class="vs-outer" id="vs-outer">
+
+          <button class="vs-btn vs-btn-prev" id="vs-prev" aria-label="Previous" onclick="vsSlide(-1)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+
+          <div class="vs-track" id="vs-track" role="list">
+
+            <div class="vs-card" role="listitem" data-id="0">
+              <video src="Images/Video_1.mp4" poster="Images/T-shirt - White.png" autoplay muted loop playsinline
+                preload="none" aria-label="Leen T-Shirt video"></video>
+              <div class="vs-overlay"></div>
+              <div class="vs-paused-icon"></div>
+              <div class="vs-info">
+              </div>
+              <button class="vs-mute" onclick="vsToggleMute(this)" title="Toggle sound">🔇</button>
+            </div>
+
+            <div class="vs-card" role="listitem" data-id="1">
+              <video src="Images/Video_2.mp4" poster="Images/Gloves - White.jpeg" autoplay muted loop playsinline
+                preload="none" aria-label="Leen Gloves video"></video>
+              <div class="vs-overlay"></div>
+              <div class="vs-paused-icon"></div>
+              <div class="vs-info">
+
+              </div>
+              <button class="vs-mute" onclick="vsToggleMute(this)" title="Toggle sound">🔇</button>
+            </div>
+
+            <div class="vs-card" role="listitem" data-id="2">
+              <video src="Images/Video_3.mp4" poster="Images/Socks - White.png" autoplay muted loop playsinline
+                preload="none" aria-label="Leen Socks video"></video>
+              <div class="vs-overlay"></div>
+              <div class="vs-paused-icon"></div>
+              <div class="vs-info">
+              </div>
+              <button class="vs-mute" onclick="vsToggleMute(this)" title="Toggle sound">🔇</button>
+            </div>
+
+            <div class="vs-card" role="listitem" data-id="3">
+              <video src="Images/Video_4.mp4" poster="Images/Pillowcase - White.png" autoplay muted loop playsinline
+                preload="none" aria-label="Leen Pillowcase video"></video>
+              <div class="vs-overlay"></div>
+              <div class="vs-paused-icon"></div>
+              <div class="vs-info">
+              </div>
+              <button class="vs-mute" onclick="vsToggleMute(this)" title="Toggle sound">🔇</button>
+            </div>
+
+            <div class="vs-card" role="listitem" data-id="4">
+              <video src="Images/Video_5.mp4" poster="Images/Face-Towels - White.jpg" autoplay muted loop playsinline
+                preload="none" aria-label="Leen Face Towels video"></video>
+              <div class="vs-overlay"></div>
+              <div class="vs-paused-icon"></div>
+              <div class="vs-info">
+
+              </div>
+              <button class="vs-mute" onclick="vsToggleMute(this)" title="Toggle sound">🔇</button>
+            </div>
+
+            <div class="vs-card" role="listitem" data-id="5">
+              <video src="Images/Video_6.mp4" poster="Images/Main Logo.jpeg" autoplay muted loop playsinline
+                preload="none" aria-label="Leen brand story video"></video>
+              <div class="vs-overlay"></div>
+              <div class="vs-paused-icon"></div>
+              <div class="vs-info">
+
+              </div>
+              <button class="vs-mute" onclick="vsToggleMute(this)" title="Toggle sound">🔇</button>
+            </div>
+
+          </div>
+
+          <button class="vs-btn vs-btn-next" id="vs-next" aria-label="Next" onclick="vsSlide(1)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+
+        </div>
+
+        <!-- Dots -->
+        <div class="vs-dots" id="vs-dots" role="tablist" aria-label="Video navigation"></div>
+
+      </div>
+    </section>
+
+
+    <section id="cta-section">
+      <div class="container">
+        <div class="reveal">
+          <h2 data-ar="ابدأ رحلتك نحو بشرة أهدأ وحياة أريح"
+            data-en="Start Your Journey to Calmer Skin and a Better Life">ابدأ رحلتك نحو بشرة أهدأ وحياة أريح</h2>
+          <p data-ar="انضم لآلاف العملاء الذين وجدوا راحتهم في منسوجات لين."
+            data-en="Join thousands of customers who found comfort in Leen textiles.">انضم لآلاف العملاء الذين وجدوا
+            راحتهم في منسوجات لين.</p>
+          <div class="cta-actions">
+            <a href="#" class="btn-white" onclick="showPage('products'); return false;" data-ar="تسوق الآن"
+              data-en="Shop Now">تسوق الآن</a>
+            <a href="#" class="btn-outline-white" onclick="showPage('contact'); return false;" data-ar="تواصل معنا"
+              data-en="Contact Us">تواصل معنا</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRODUCTS PAGE -->
+  <div id="products-page" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <span class="section-label" data-ar="متجر لين" data-en="Leen Store">متجر لين</span>
+        <h1 data-ar="منتجاتنا الطبيعية" data-en="Our Natural Products">منتجاتنا الطبيعية</h1>
+        <p data-ar="كل منتج مصنوع بعناية من القطن الطبيعي وألياف الموز لحماية بشرتك الحساسة"
+          data-en="Each product is carefully crafted from natural cotton and banana fibers to protect your sensitive skin">
+          كل منتج مصنوع بعناية من القطن الطبيعي وألياف الموز لحماية بشرتك الحساسة</p>
+      </div>
+    </div>
+    <div class="container products-grid">
+      <div class="filter-bar" id="filter-bar">
+        <button class="filter-btn active" data-filter="all" data-ar="الكل" data-en="All">الكل</button>
+        <button class="filter-btn" data-filter="clothing" data-ar="ملابس" data-en="Clothing">ملابس</button>
+        <button class="filter-btn" data-filter="accessories" data-ar="إكسسوارات"
+          data-en="Accessories">إكسسوارات</button>
+        <button class="filter-btn" data-filter="home" data-ar="منزل" data-en="Home">منزل</button>
+      </div>
+      <div class="products-grid-full" id="products-grid-full"></div>
+    </div>
+  </div>
+
+  <!-- DETAIL PAGE -->
+  <div id="detail-page" class="page">
+    <div class="container">
+      <button class="back-btn" onclick="goBack()" id="back-btn">→ <span>العودة للمنتجات</span></button>
+      <div class="detail-grid" id="detail-content"></div>
+    </div>
+  </div>
+
+  <!-- ABOUT PAGE -->
+  <div id="about-page" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <span class="section-label" data-ar="قصتنا" data-en="Our Story">قصتنا</span>
+        <h1 data-ar="من نحن" data-en="About Leen">من نحن</h1>
+        <p data-ar="بدأت لين من شغفة حقيقية بمساعدة مرضى الأكزيما على العيش بشكل أفضل"
+          data-en="Leen started from a genuine passion for helping eczema patients live better lives">بدأت لين من شغفة
+          حقيقية بمساعدة مرضى الأكزيما على العيش بشكل أفضل</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="about-story">
+        <div class="reveal">
+          <span class="section-label" data-ar="قصتنا" data-en="Our Story">قصتنا</span>
+          <h2 data-ar="من ألم شخصي إلى حل حقيقي" data-en="From Personal Pain to a Real Solution">من ألم شخصي إلى حل
+            حقيقي</h2>
+          <p data-ar="بدأت فكرة لين حين عانى أحد أفراد مؤسسينا من الأكزيما لسنوات طويلة، وأدرك أن المنتجات المتاحة في السوق المصري لا تلبي احتياجات الجلد الحساس بشكل حقيقي."
+            data-en="Leen's idea began when one of our founders suffered from eczema for years, realizing that products available in the Egyptian market don't genuinely meet sensitive skin needs.">
+            بدأت فكرة لين حين عانى أحد أفراد مؤسسينا من الأكزيما لسنوات طويلة، وأدرك أن المنتجات المتاحة في السوق المصري
+            لا تلبي احتياجات الجلد الحساس بشكل حقيقي.</p>
+          <p data-ar="بعد سنوات من البحث والتطوير، توصلنا إلى مزيج فريد من القطن الطبيعي المصري وألياف الموز المعاد تدويرها."
+            data-en="After years of research, we arrived at a unique blend of Egyptian natural cotton and recycled banana fibers.">
+            بعد سنوات من البحث والتطوير، توصلنا إلى مزيج فريد من القطن الطبيعي المصري وألياف الموز المعاد تدويرها.</p>
+          <a href="#" class="btn-primary" style="margin-top:12px;" onclick="showPage('contact'); return false;"
+            data-ar="تواصل معنا" data-en="Get in Touch">تواصل معنا</a>
+        </div>
+        <div class="about-visual-block reveal reveal-delay-2">
+          <div class="about-stat-item">
+            <div class="big" data-ar="2026" data-en="2026">2026</div>
+            <p data-ar="سنة التأسيس" data-en="Year Founded">سنة التأسيس</p>
+          </div>
+          <div style="height:1px;background:rgba(46,93,40,0.1)"></div>
+          <div class="about-stat-item">
+            <div class="big">5+</div>
+            <p data-ar="منتجات متخصصة" data-en="Specialized Products">منتجات متخصصة</p>
+          </div>
+          <div style="height:1px;background:rgba(46,93,40,0.1)"></div>
+          <div class="about-stat-item">
+            <div class="big">1000+</div>
+            <p data-ar="عميل سعيد" data-en="Happy Customers">عميل سعيد</p>
+          </div>
+          <div style="height:1px;background:rgba(46,93,40,0.1)"></div>
+          <div class="about-stat-item">
+            <div class="big" data-ar="مصر" data-en="Egypt">مصر</div>
+            <p data-ar="توصيل لجميع المحافظات" data-en="Nationwide Delivery">توصيل لجميع المحافظات</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-values">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label" data-ar="قيمنا" data-en="Our Values">قيمنا</span>
+          <h2 data-ar="ما الذي يحركنا؟" data-en="What Drives Us?">ما الذي يحركنا؟</h2>
+        </div>
+        <div class="values-grid">
+          <div class="value-card reveal reveal-delay-1">
+            <div class="icon">💚</div>
+            <h3 data-ar="الرعاية الحقيقية" data-en="Genuine Care">الرعاية الحقيقية</h3>
+            <p data-ar="كل قرار نتخذه يضع مريض الأكزيما في المركز أولاً"
+              data-en="Every decision puts the eczema patient first">كل قرار نتخذه يضع مريض الأكزيما في المركز أولاً</p>
+          </div>
+          <div class="value-card reveal reveal-delay-2">
+            <div class="icon">🔬</div>
+            <h3 data-ar="العلم والبحث" data-en="Science & Research">العلم والبحث</h3>
+            <p data-ar="نطور منتجاتنا بناءً على الأدلة العلمية" data-en="We develop based on scientific evidence">نطور
+              منتجاتنا بناءً على الأدلة العلمية</p>
+          </div>
+          <div class="value-card reveal reveal-delay-3">
+            <div class="icon">🌍</div>
+            <h3 data-ar="الاستدامة البيئية" data-en="Environmental Sustainability">الاستدامة البيئية</h3>
+            <p data-ar="نستخدم مواد معاد تدويرها لتقليل أثرنا البيئي"
+              data-en="We use recycled materials to minimize our environmental footprint">نستخدم مواد معاد تدويرها
+              لتقليل أثرنا البيئي</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="materials-section">
+      <div class="container">
+        <div class="text-center reveal" style="margin-bottom:0;">
+          <span class="section-label" data-ar="موادنا" data-en="Our Materials">موادنا</span>
+          <h2 data-ar="خامات تحمل الفرق" data-en="Materials That Make the Difference">خامات تحمل الفرق</h2>
+        </div>
+        <div class="material-cards">
+          <div class="material-card reveal reveal-delay-1"><span class="material-icon">🌿</span>
+            <div class="material-info">
+              <h3 data-ar="القطن الطبيعي المصري" data-en="Egyptian Natural Cotton">القطن الطبيعي المصري</h3>
+              <p data-ar="نستخدم أجود أنواع القطن المصري المزروع بدون مبيدات حشرية."
+                data-en="We use the finest Egyptian cotton grown without pesticides.">نستخدم أجود أنواع القطن المصري
+                المزروع بدون مبيدات حشرية.</p><span class="material-badge" data-ar="خالٍ من المبيدات"
+                data-en="Pesticide-Free">خالٍ من المبيدات</span>
+            </div>
+          </div>
+          <div class="material-card reveal reveal-delay-2"><span class="material-icon">🍌</span>
+            <div class="material-info">
+              <h3 data-ar="ألياف الموز المعاد تدويرها" data-en="Recycled Banana Fibers">ألياف الموز المعاد تدويرها</h3>
+              <p data-ar="ألياف نباتية مستخرجة من ساق شجر الموز. مضادة للبكتيريا ومستدامة بيئياً."
+                data-en="Plant fibers from banana tree trunks. Naturally antibacterial and sustainable.">ألياف نباتية
+                مستخرجة من ساق شجر الموز. مضادة للبكتيريا ومستدامة بيئياً.</p><span class="material-badge"
+                data-ar="مضاد للبكتيريا طبيعياً" data-en="Naturally Antibacterial">مضاد للبكتيريا طبيعياً</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <div id="contact-page" class="page">
+    <div class="page-hero">
+      <div class="container">
+        <span class="section-label" data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</span>
+        <h1 data-ar="تواصل وطلب" data-en="Contact & Order">تواصل وطلب</h1>
+        <p data-ar="أرسل طلبك وسنتواصل معك في أقرب وقت"
+          data-en="Send your order and we'll contact you as soon as possible">أرسل طلبك وسنتواصل معك في أقرب وقت</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <h2 data-ar="نحن هنا لمساعدتك" data-en="We're Here to Help">نحن هنا لمساعدتك</h2>
+          <p data-ar="لا يوجد دفع إلكتروني — فقط أرسل طلبك وسنتصل بك. نقبل الدفع عند الاستلام."
+            data-en="No online payment — just send your order and we'll call you. Cash on delivery.">لا يوجد دفع
+            إلكتروني — فقط أرسل طلبك وسنتصل بك. نقبل الدفع عند الاستلام.</p>
+          <div class="contact-methods">
+            <div class="contact-method"><span class="contact-method-icon">📞</span>
+              <div class="contact-method-text"><strong data-ar="اتصل بنا" data-en="Call Us">اتصل
+                  بنا</strong><span>01005023763</span></div>
+            </div>
+            <div class="contact-method"><span class="contact-method-icon">💬</span>
+              <div class="contact-method-text"><strong data-ar="واتساب"
+                  data-en="WhatsApp">واتساب</strong><span>01005023763</span></div>
+            </div>
+            <div class="contact-method"><span class="contact-method-icon">📍</span>
+              <div class="contact-method-text"><strong data-ar="المنطقة" data-en="Region">المنطقة</strong><span
+                  data-ar="مدينة السادات" data-en="Sadat City">مدينة السادات</span></div>
+            </div>
+            <div class="contact-method"><span class="contact-method-icon">⏰</span>
+              <div class="contact-method-text"><strong data-ar="أوقات العمل" data-en="Working Hours">أوقات
+                  العمل</strong><span data-ar="السبت – الخميس: ٩ص – ١٠م" data-en="Sat – Thu: 9am – 10pm">السبت – الخميس:
+                  ٩ص – ١٠م</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="order-form-wrap reveal reveal-delay-2">
+          <h3 data-ar="استمارة الطلب" data-en="Order Form">استمارة الطلب</h3>
+          <div class="form-grid" id="order-form">
+            <div class="form-group"><label class="form-label" data-ar="الاسم الكامل *" data-en="Full Name *">الاسم
+                الكامل *</label><input type="text" class="form-input" id="f-name" data-ar-placeholder="أدخل اسمك الكامل"
+                data-en-placeholder="Enter your full name" /></div>
+            <div class="form-group"><label class="form-label" data-ar="رقم الهاتف *" data-en="Phone Number *">رقم الهاتف
+                *</label><input type="tel" class="form-input" id="f-phone" data-ar-placeholder="01xxxxxxxxx"
+                data-en-placeholder="01xxxxxxxxx" /></div>
+            <div class="form-group full"><label class="form-label" data-ar="المحافظة / المنطقة *"
+                data-en="Governorate / Area *">المحافظة / المنطقة *</label><input type="text" class="form-input"
+                id="f-city" data-ar-placeholder="مثال: المنصورة، الدقهلية"
+                data-en-placeholder="e.g. Mansoura, Dakahlia" /></div>
+            <div class="form-group full"><label class="form-label" data-ar="العنوان التفصيلي"
+                data-en="Detailed Address">العنوان التفصيلي</label><input type="text" class="form-input" id="f-address"
+                data-ar-placeholder="الشارع، المبنى، الشقة..." data-en-placeholder="Street, building, apartment..." />
+            </div>
+            <div class="form-group"><label class="form-label" data-ar="المنتج المطلوب *"
+                data-en="Required Product *">المنتج المطلوب *</label><select class="form-select" id="f-product">
+                <option value="" data-ar="اختر منتج..." data-en="Choose product...">اختر منتج...</option>
+                <option value="tshirt" data-ar="تيشرت T-Shirt" data-en="T-Shirt">تيشرت T-Shirt</option>
+                <option value="gloves" data-ar="قفازات" data-en="Gloves">قفازات</option>
+                <option value="socks" data-ar="جوارب" data-en="Socks">جوارب</option>
+                <option value="pillowcase" data-ar="كيس وسادة" data-en="Pillowcase">كيس وسادة</option>
+                <option value="towel" data-ar="فوط وجه" data-en="Face Towels">فوط وجه</option>
+              </select></div>
+            <div class="form-group"><label class="form-label" data-ar="اللون المفضل" data-en="Preferred Color">اللون
+                المفضل</label><select class="form-select" id="f-color">
+                <option value="" data-ar="اختر لون..." data-en="Choose color...">اختر لون...</option>
+                <option value="white" data-ar="أبيض" data-en="White">أبيض</option>
+                <option value="grey" data-ar="رمادي" data-en="Grey">رمادي</option>
+                <option value="black" data-ar="اسود" data-en="Black">اسود</option>
+                <option value="navy" data-ar="كحلي" data-en="Navy Blue">كحلي</option>
+                <option value="beige" data-ar="بيج فاتح" data-en="Beige">بيج فاتح</option>
+              </select></div>
+            <div class="form-group"><label class="form-label" data-ar="المقاس (للملابس)"
+                data-en="Size (for clothing)">المقاس</label><select class="form-select" id="f-size">
+                <option value="">S / M / L / XL / XXL</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+              </select></div>
+            <div class="form-group"><label class="form-label" data-ar="الكمية" data-en="Quantity">الكمية</label><input
+                type="number" class="form-input" id="f-qty" value="1" min="1" max="20" /></div>
+            <div class="form-group full"><label class="form-label" data-ar="ملاحظات إضافية"
+                data-en="Additional Notes">ملاحظات إضافية</label><textarea class="form-textarea" id="f-notes"
+                data-ar-placeholder="أي تفاصيل إضافية..." data-en-placeholder="Any additional details..."></textarea>
+            </div>
+            <div class="form-group full">
+              <p class="form-note" data-ar="* سيتم التواصل معك خلال 24 ساعة. الدفع عند الاستلام."
+                data-en="* We'll contact you within 24 hours. Cash on delivery.">* سيتم التواصل معك خلال 24 ساعة. الدفع
+                عند الاستلام.</p>
+            </div>
+          </div>
+          <div class="form-submit">
+            <button class="btn-primary" onclick="submitOrder()" style="width:100%;justify-content:center;"
+              id="submit-btn">
+              <span>📩</span><span data-ar="إرسال الطلب" data-en="Send Order">إرسال الطلب</span>
+            </button>
+          </div>
+          <div class="success-msg" id="success-msg"><span>✅ </span><span
+              data-ar="تم إرسال طلبك بنجاح! سنتواصل معك خلال 24 ساعة."
+              data-en="Your order was sent! We'll contact you within 24 hours.">تم إرسال طلبك بنجاح! سنتواصل معك خلال 24
+              ساعة.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 data-ar="لين" data-en="Leen">لين</h3>
+          <p data-ar="منسوجات طبيعية مريحة للبشرة الحساسة." data-en="Natural textiles comfortable for sensitive skin.">
+            منسوجات طبيعية مريحة للبشرة الحساسة.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('home'); return false;" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+            </li>
+            <li><a href="#" onclick="showPage('products'); return false;" data-ar="المنتجات"
+                data-en="Products">المنتجات</a></li>
+            <li><a href="#" onclick="showPage('about'); return false;" data-ar="من نحن" data-en="About">من نحن</a></li>
+            <li><a href="#" onclick="showPage('contact'); return false;" data-ar="اطلب الآن" data-en="Order Now">اطلب
+                الآن</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="المنتجات" data-en="Products">المنتجات</h4>
+          <ul>
+            <li><a href="#" onclick="openProduct(0); return false;" data-ar="تيشرتات" data-en="T-Shirts">تيشرتات</a>
+            </li>
+            <li><a href="#" onclick="openProduct(1); return false;" data-ar="قفازات" data-en="Gloves">قفازات</a></li>
+            <li><a href="#" onclick="openProduct(2); return false;" data-ar="جوارب" data-en="Socks">جوارب</a></li>
+            <li><a href="#" onclick="openProduct(3); return false;" data-ar="أكياس وسائد" data-en="Pillowcases">أكياس
+                وسائد</a></li>
+            <li><a href="#" onclick="openProduct(4); return false;" data-ar="فوط وجه" data-en="Face Towels">فوط وجه</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="تواصل معنا" data-en="Contact">تواصل معنا</h4>
+          <ul>
+            <li><a href="#">📞 01005023763</a></li>
+            <li><a href="#">💬 WhatsApp</a></li>
+            <li><a href="#" data-ar="📍مدينة السادات" data-en="📍 Sadat City">📍 مدينة السادات</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-ar="© 2026 لين — جميع الحقوق محفوظة" data-en="© 2026 Leen — All rights reserved">© 2026 لين — جميع
+          الحقوق محفوظة</span>
+        <span data-ar="صُنع بـ ❤️ لمرضى الأكزيما في مصر" data-en="Made with ❤️ for eczema patients in Egypt">صُنع بـ ❤️
+          لمرضى الأكزيما في مصر</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PRODUCTS = [
+      {
+        id: 0, emoji: '👕',
+        images: ['Images/T-shirt - White.png', 'Images/T-shirt - Grey.png', 'Images/T-shirt - Black.png', 'Images/T-shirt - Navy Blue.png', 'Images/T-shirt - Beige.png'],
+        category_ar: 'ملابس', category_en: 'Clothing', filter: 'clothing',
+        name_ar: 'تيشرت لين', name_en: 'Leen T-Shirt', price: 250,
+        tag_ar: 'الأكثر مبيعاً', tag_en: 'Best Seller',
+        desc_ar: 'تيشرت مريح مصنوع من القطن الطبيعي وألياف الموز، ناعم على البشرة الحساسة، متنفس، وخالٍ تماماً من المواد الكيميائية المهيجة.',
+        desc_en: 'A comfortable shirt made from natural cotton and banana fibers, soft on sensitive skin, breathable, and completely free of irritating chemicals.',
+        sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+        colors: [
+          { name_ar: 'أبيض', name_en: 'White', hex: '#FFFFFF' },
+          { name_ar: 'رمادي', name_en: 'Grey', hex: '#A9A9A9' },
+          { name_ar: 'أسود', name_en: 'Black', hex: '#222222' },
+          { name_ar: 'كحلي', name_en: 'Navy Blue', hex: '#1D2951' },
+          { name_ar: 'بيج', name_en: 'Beige', hex: '#D2B48C' },
+        ],
+        features_ar: ['قطن طبيعي 100%', 'ألياف موز مستدامة', 'خالٍ من الأصباغ المهيجة', 'متنفس ومريح طول اليوم', 'يتحمل الغسيل المتكرر'],
+        features_en: ['100% natural cotton', 'Sustainable banana fibers', 'Free from irritating dyes', 'Breathable & comfortable all day', 'Withstands repeated washing'],
+      },
+      {
+        id: 1, emoji: '🧤',
+        images: ['Images/Gloves - White.jpeg', 'Images/Gloves - Grey.png', 'Images/Gloves - Black.png', 'Images/Gloves - Navy Blue.png', 'Images/Gloves - Beige.png'],
+        category_ar: 'إكسسوارات', category_en: 'Accessories', filter: 'accessories',
+        name_ar: 'قفازات لين', name_en: 'Leen Gloves', price: 150,
+        tag_ar: 'مريحة جداً', tag_en: 'Extra Comfort',
+        desc_ar: 'قفازات ناعمة، تمنع الخدش اللاإرادي أثناء الليل وتحمي يديك من التهيج المستمر.',
+        desc_en: 'Soft gloves that prevent involuntary scratching at night and protect your hands from constant irritation.',
+        sizes: ['S/M', 'L/XL'],
+        colors: [
+          { name_ar: 'أبيض', name_en: 'White', hex: '#FFFFFF' },
+          { name_ar: 'رمادي', name_en: 'Grey', hex: '#A9A9A9' },
+          { name_ar: 'أسود', name_en: 'Black', hex: '#222222' },
+          { name_ar: 'كحلي', name_en: 'Navy Blue', hex: '#1D2951' },
+          { name_ar: 'بيج', name_en: 'Beige', hex: '#D2B48C' },
+        ],
+        features_ar: ['تمنع الخدش الليلي', 'مرنة تلائم جميع الأحجام', 'قابلة للغسيل', 'لا تؤثر على حرارة اليد', 'خيوط ناعمة جداً'],
+        features_en: ['Prevents nighttime scratching', 'Flexible fits all sizes', 'Machine washable', 'Doesn\'t affect hand temperature', 'Ultra-fine threads'],
+      },
+      {
+        id: 2, emoji: '🧦',
+        images: ['Images/Socks - White.png', 'Images/Socks - Grey.png', 'Images/Socks - Black.png', 'Images/Socks - Navy Blue.png', 'Images/Socks - Beige.png'],
+        category_ar: 'ملابس', category_en: 'Clothing', filter: 'clothing',
+        name_ar: 'جوارب لين', name_en: 'Leen Socks', price: 130,
+        tag_ar: 'مريحة جداً', tag_en: 'Extra Comfort',
+        desc_ar: 'جوارب خالية من المطاط الضاغط، مصنوعة من خيوط قطنية ناعمة، مثالية لمن يعانون من أكزيما القدمين.',
+        desc_en: 'Elastic-free socks made from soft cotton threads, perfect for those with foot eczema and dermatitis.',
+        sizes: ['S', 'M', 'L'],
+        colors: [
+          { name_ar: 'أبيض', name_en: 'White', hex: '#FFFFFF' },
+          { name_ar: 'رمادي', name_en: 'Grey', hex: '#A9A9A9' },
+          { name_ar: 'أسود', name_en: 'Black', hex: '#222222' },
+          { name_ar: 'كحلي', name_en: 'Navy Blue', hex: '#1D2951' },
+          { name_ar: 'بيج', name_en: 'Beige', hex: '#D2B48C' },
+        ],
+        features_ar: ['بدون مطاط ضاغط', 'لا تترك آثاراً على الجلد', 'تنظم الرطوبة', 'حافة ناعمة بلا خياطة', 'مثالية للأطفال والكبار'],
+        features_en: ['No tight elastic', 'No skin marks', 'Moisture-regulating', 'Smooth seamless edge', 'Ideal for kids and adults'],
+      },
+      {
+        id: 3, emoji: '🛏️',
+        images: ['Images/Pillowcase - White.png', 'Images/Pillowcase - Grey.png', 'Images/Pillowcase - Black.png', 'Images/Pillowcase - Navy Blue.png', 'Images/Pillowcase - Beige.png'],
+        category_ar: 'منزل', category_en: 'Home', filter: 'home',
+        name_ar: 'كيس وسادة لين', name_en: 'Leen Pillowcase', price: 200,
+        tag_ar: 'نوم صحي', tag_en: 'Healthy Sleep',
+        desc_ar: 'كيس وسادة بملمس فائق النعومة يقلل الاحتكاك أثناء النوم ويمنع تهيج بشرة الوجه والرقبة.',
+        desc_en: 'An ultra-soft pillowcase that reduces friction during sleep and prevents irritation of facial and neck skin.',
+        sizes: ['قياسي', 'كبير'],
+        colors: [
+          { name_ar: 'أبيض', name_en: 'White', hex: '#FFFFFF' },
+          { name_ar: 'رمادي', name_en: 'Grey', hex: '#A9A9A9' },
+          { name_ar: 'أسود', name_en: 'Black', hex: '#222222' },
+          { name_ar: 'كحلي', name_en: 'Navy Blue', hex: '#1D2951' },
+          { name_ar: 'بيج', name_en: 'Beige', hex: '#D2B48C' },
+        ],
+        features_ar: ['يقلل الاحتكاك الليلي', 'ناعم كالحرير', 'ضد العث والبكتيريا', 'غسيل سهل', 'محافظ على لونه'],
+        features_en: ['Reduces nighttime friction', 'Silk-soft', 'Anti-mite & antibacterial', 'Easy to wash', 'Color-fast'],
+      },
+      {
+        id: 4, emoji: '🏖️',
+        images: ['Images/Face-Towels - White.jpg', 'Images/Face-Towels - Grey.jpg', 'Images/Face-Towels - Black.jpg', 'Images/Face-Towels - Navy Blue.jpg', 'Images/Face-Towels - Beige.jpg'],
+        category_ar: 'منزل', category_en: 'Home', filter: 'home',
+        name_ar: 'فوط وجه لين', name_en: 'Leen Face Towels', price: 220,
+        tag_ar: 'للبشرة الحساسة', tag_en: 'For Sensitive Skin',
+        desc_ar: 'فوط وجه فائقة النعومة مصنوعة من القطن الطبيعي وألياف الموز، لا تسبب أي تهيج عند تجفيف البشرة.',
+        desc_en: 'Ultra-soft face towels made from natural cotton and banana fibers, causing no irritation when drying sensitive skin.',
+        sizes: ['قياسي'],
+        colors: [
+          { name_ar: 'أبيض', name_en: 'White', hex: '#FFFFFF' },
+          { name_ar: 'رمادي', name_en: 'Grey', hex: '#A9A9A9' },
+          { name_ar: 'أسود', name_en: 'Black', hex: '#222222' },
+          { name_ar: 'كحلي', name_en: 'Navy Blue', hex: '#1D2951' },
+          { name_ar: 'بيج', name_en: 'Beige', hex: '#D2B48C' },
+        ],
+        features_ar: ['لا تسبب أي احتكاك', 'امتصاص عالٍ للرطوبة', 'خالية من الأصباغ الاصطناعية', 'تجف بسرعة', 'مضادة للفطريات'],
+        features_en: ['No irritating friction', 'High moisture absorption', 'Free of synthetic dyes', 'Quick-drying', 'Antifungal'],
+      },
+    ];
+
+    let currentLang = 'ar';
+    let currentPage = 'home';
+    let previousPage = 'home';
+    let selectedColors = PRODUCTS.map(() => 0);
+    let selectedSizes = PRODUCTS.map(p => p.sizes[0]);
+    let detailQty = 1;
+
+    function toggleLang() { currentLang = currentLang === 'ar' ? 'en' : 'ar'; applyLang(); }
+
+    function applyLang() {
+      const html = document.documentElement;
+      const isAr = currentLang === 'ar';
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+      document.getElementById('lang-label').textContent = isAr ? 'English' : 'العربية';
+      document.getElementById('lang-label-mobile').textContent = isAr ? 'English' : 'العربية';
+      document.querySelectorAll('[data-ar]').forEach(el => {
+        const txt = el.getAttribute('data-' + currentLang);
+        if (txt !== null) el.textContent = txt;
+      });
+      document.querySelectorAll('[data-ar-placeholder]').forEach(el => {
+        const ph = el.getAttribute('data-' + currentLang + '-placeholder');
+        if (ph !== null) el.placeholder = ph;
+      });
+      renderHomeProducts();
+      renderProductsPage();
+      if (currentPage === 'detail') renderDetailPage(window._currentDetailId);
+      const backBtn = document.getElementById('back-btn');
+      if (backBtn) {
+        backBtn.childNodes[0].textContent = isAr ? '→ ' : '← ';
+        backBtn.querySelector('span').textContent = isAr ? 'العودة للمنتجات' : 'Back to Products';
+      }
+    }
+
+    function showPage(pageId) {
+      previousPage = currentPage;
+      currentPage = pageId;
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId + '-page').classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      document.querySelectorAll('.nav-links a[data-page]').forEach(a => {
+        a.classList.toggle('active-page', a.dataset.page === pageId);
+      });
+      if (pageId === 'products') renderProductsPage();
+      if (pageId === 'home') renderHomeProducts();
+      setupRevealObserver();
+    }
+
+    function goBack() { showPage(previousPage === 'detail' ? 'products' : (previousPage || 'products')); }
+
+    function productImageHTML(p, colorIdx, cssClass) {
+      const src = p.images[colorIdx];
+      const name = currentLang === 'ar' ? p.name_ar : p.name_en;
+      return `
+        <img
+          src="${src}"
+          alt="${name}"
+          class="${cssClass}"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"
+        />
+        <span class="${cssClass === 'product-img' ? 'product-emoji-fallback' : 'detail-product-emoji'}"
+              style="display:none">${p.emoji}</span>`;
+    }
+
+    function productCardHTML(p, index) {
+      const colorDots = p.colors.map((c, i) =>
+        `<span class="color-dot ${i === selectedColors[p.id] ? 'active' : ''}"
+          style="background:${c.hex}"
+          onclick="selectColor(event,${p.id},${i})"
+          title="${currentLang === 'ar' ? c.name_ar : c.name_en}"></span>`
+      ).join('');
+      return `
+      <div class="product-card reveal reveal-delay-${(index % 3) + 1}"
+           data-filter="${p.filter}"
+           onclick="openProduct(${p.id})">
+        <div class="product-img-wrap">
+          ${productImageHTML(p, selectedColors[p.id], 'product-img')}
+          <span class="product-tag">${currentLang === 'ar' ? p.tag_ar : p.tag_en}</span>
+          <div class="product-colors-preview">${colorDots}</div>
+        </div>
+        <div class="product-body">
+          <div class="product-category">${currentLang === 'ar' ? p.category_ar : p.category_en}</div>
+          <div class="product-name">${currentLang === 'ar' ? p.name_ar : p.name_en}</div>
+          <p class="product-desc">${currentLang === 'ar' ? p.desc_ar : p.desc_en}</p>
+          <div class="product-footer">
+            <div class="product-price">${p.price} <span>${currentLang === 'ar' ? 'جنيه' : 'EGP'}</span></div>
+            <button class="btn-order" onclick="event.stopPropagation(); openProduct(${p.id})">
+              ${currentLang === 'ar' ? 'اطلب الآن' : 'Order Now'}
+            </button>
+          </div>
+        </div>
+      </div>`;
+    }
+
+    function renderHomeProducts() {
+      const grid = document.getElementById('home-products-grid');
+      if (!grid) return;
+      grid.innerHTML = PRODUCTS.slice(0, 3).map((p, i) => productCardHTML(p, i)).join('');
+      setupRevealObserver();
+    }
+
+    (function initVideoSlider() {
+
+      var track = document.getElementById('vs-track');
+      var prevBtn = document.getElementById('vs-prev');
+      var nextBtn = document.getElementById('vs-next');
+      var dotsWrap = document.getElementById('vs-dots');
+
+      if (!track) return;
+
+      var cards = Array.from(track.querySelectorAll('.vs-card'));
+      var cardCount = cards.length;
+
+      cards.forEach(function (_, i) {
+        var dot = document.createElement('button');
+        dot.className = 'vs-dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('role', 'tab');
+        dot.setAttribute('aria-label', 'Video ' + (i + 1));
+        dot.addEventListener('click', function () { vsScrollToCard(i); });
+        dotsWrap.appendChild(dot);
+      });
+
+      var dots = Array.from(dotsWrap.querySelectorAll('.vs-dot'));
+
+      function isRTL() {
+        return document.documentElement.getAttribute('dir') === 'rtl';
+      }
+
+      function getCardStep() {
+        if (!cards[0]) return 280;
+        var style = window.getComputedStyle(track);
+        var gap = parseFloat(style.gap || style.columnGap) || 20;
+        return cards[0].offsetWidth + gap;
+      }
+
+      function normalizedScroll() {
+        return Math.abs(track.scrollLeft);
+      }
+
+      function vsScrollToCard(index) {
+        var step = getCardStep();
+        var pos = index * step;
+        track.scrollTo({ left: isRTL() ? -pos : pos, behavior: 'smooth' });
+      }
+
+      window.vsSlide = function (dir) {
+        var step = getCardStep();
+        var visible = Math.max(1, Math.floor(track.offsetWidth / step));
+        var delta = dir * step * visible;
+        track.scrollBy({ left: isRTL() ? -delta : delta, behavior: 'smooth' });
+      };
+
+      function updateUI() {
+        var step = getCardStep();
+        var scroll = normalizedScroll();
+        var active = Math.round(scroll / step);
+        active = Math.min(active, cardCount - 1);
+
+        dots.forEach(function (d, i) {
+          d.classList.toggle('active', i === active);
+        });
+
+        var atStart = scroll < 6;
+        var atEnd = scroll + track.offsetWidth >= track.scrollWidth - 6;
+        if (prevBtn) prevBtn.disabled = atStart;
+        if (nextBtn) nextBtn.disabled = atEnd;
+      }
+
+      track.addEventListener('scroll', updateUI, { passive: true });
+
+      var dragState = { active: false, startX: 0, scrollStart: 0 };
+
+      track.addEventListener('mousedown', function (e) {
+        dragState.active = true;
+        dragState.startX = e.pageX;
+        dragState.scrollStart = track.scrollLeft;
+        track.classList.add('is-dragging');
+        e.preventDefault();
+      });
+
+      document.addEventListener('mousemove', function (e) {
+        if (!dragState.active) return;
+        var dx = e.pageX - dragState.startX;
+        track.scrollLeft = dragState.scrollStart - dx;
+      });
+
+      document.addEventListener('mouseup', function () {
+        if (!dragState.active) return;
+        dragState.active = false;
+        track.classList.remove('is-dragging');
+      });
+
+      var ioOptions = { threshold: 0.45 };
+
+      var cardObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var vid = entry.target.querySelector('video');
+          if (!vid) return;
+          if (entry.isIntersecting) {
+            vid.play().catch(function () { });
+            entry.target.classList.remove('vs-paused');
+          } else {
+            vid.pause();
+            entry.target.classList.add('vs-paused');
+          }
+        });
+      }, ioOptions);
+
+      cards.forEach(function (card) { cardObserver.observe(card); });
+
+      // ── Mute toggle (exposed globally for onclick) ──
+      window.vsToggleMute = function (btn) {
+        var vid = btn.closest('.vs-card').querySelector('video');
+        vid.muted = !vid.muted;
+        btn.textContent = vid.muted ? '🔇' : '🔊';
+      };
+
+      var lazyObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var vid = entry.target.querySelector('video[preload="none"]');
+          if (vid) {
+            vid.preload = 'metadata';
+            vid.load();
+          }
+          lazyObserver.unobserve(entry.target);
+        });
+      }, { rootMargin: '0px 0px 300px 0px' });
+
+      cards.forEach(function (card) { lazyObserver.observe(card); });
+
+      updateUI();
+
+    })();
+
+    function renderProductsPage() {
+      const grid = document.getElementById('products-grid-full');
+      if (!grid) return;
+      grid.innerHTML = PRODUCTS.map((p, i) => productCardHTML(p, i)).join('');
+      setupFilterBtns();
+      setupRevealObserver();
+    }
+
+    function selectColor(e, productId, colorIndex) {
+      e.stopPropagation();
+      selectedColors[productId] = colorIndex;
+      renderHomeProducts();
+      renderProductsPage();
+      if (currentPage === 'detail') renderDetailPage(productId);
+    }
+
+    function setupFilterBtns() {
+      const btns = document.querySelectorAll('#filter-bar .filter-btn');
+      btns.forEach(btn => {
+        btn.onclick = () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.dataset.filter;
+          document.querySelectorAll('#products-grid-full .product-card').forEach(card => {
+            card.style.display = (filter === 'all' || card.dataset.filter === filter) ? '' : 'none';
+          });
+        };
+      });
+    }
+
+    window._currentDetailId = 0;
+
+    function openProduct(id) {
+      window._currentDetailId = id;
+      detailQty = 1;
+      showPage('detail');
+      renderDetailPage(id);
+    }
+
+    function renderDetailPage(id) {
+      const p = PRODUCTS[id];
+      const colorIdx = selectedColors[id];
+      const currentColor = p.colors[colorIdx];
+      const colorSwatches = p.colors.map((c, i) =>
+        `<span class="color-swatch ${i === colorIdx ? 'active' : ''}"
+          style="background:${c.hex}; box-shadow:0 2px 6px rgba(0,0,0,0.14)"
+          data-name="${currentLang === 'ar' ? c.name_ar : c.name_en}"
+          onclick="detailSelectColor(${id},${i})"></span>`
+      ).join('');
+      const sizeButtons = p.sizes.map(s =>
+        `<button class="size-btn ${selectedSizes[id] === s ? 'active' : ''}" onclick="detailSelectSize(${id},'${s}')">${s}</button>`
+      ).join('');
+      const features = (currentLang === 'ar' ? p.features_ar : p.features_en)
+        .map(f => `<div class="feature-row"><span>✓</span><span>${f}</span></div>`).join('');
+      const thumbsHTML = p.colors.map((c, i) => `
+        <div class="detail-thumb ${i === colorIdx ? 'active' : ''}"
+             onclick="detailSelectColor(${id},${i})">
+          <img src="${p.images[i]}"
+               alt="${currentLang === 'ar' ? c.name_ar : c.name_en}"
+               style="width:100%;height:100%;object-fit:cover"
+               onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\\'detail-thumb-emoji\\'>${p.emoji}</div>'" />
+        </div>`).join('');
+      document.getElementById('detail-content').innerHTML = `
+        <div class="detail-gallery">
+          <div class="detail-main-img" id="detail-main-wrap">
+            ${productImageHTML(p, colorIdx, 'detail-product-img')}
+          </div>
+          <div class="detail-thumbs">${thumbsHTML}</div>
+        </div>
+        <div class="detail-info">
+          <div class="detail-breadcrumb">
+            <span onclick="showPage('products')" style="cursor:pointer">
+              ${currentLang === 'ar' ? 'المنتجات' : 'Products'}
+            </span> /
+            ${currentLang === 'ar' ? p.name_ar : p.name_en}
+          </div>
+          <h1 class="detail-name">${currentLang === 'ar' ? p.name_ar : p.name_en}</h1>
+          <div class="detail-rating">
+            <span style="color:#f5a623">★★★★★</span>
+            <span>${currentLang === 'ar' ? '(٤٨ تقييم)' : '(48 reviews)'}</span>
+          </div>
+          <div class="detail-price-row">
+            <span class="detail-price">${p.price}</span>
+            <span class="detail-price-sub">${currentLang === 'ar' ? 'جنيه مصري' : 'EGP'}</span>
+          </div>
+          <p style="color:var(--text-mid);line-height:1.8;margin-bottom:28px;font-size:0.95rem;">
+            ${currentLang === 'ar' ? p.desc_ar : p.desc_en}
+          </p>
+          <div class="detail-section-label">
+            ${currentLang === 'ar' ? 'اللون: ' : 'Color: '}
+            <strong style="color:var(--green-dark)">
+              ${currentLang === 'ar' ? currentColor.name_ar : currentColor.name_en}
+            </strong>
+          </div>
+          <div class="color-picker">${colorSwatches}</div>
+          ${p.sizes.length > 1 ? `
+            <div class="detail-section-label">${currentLang === 'ar' ? 'المقاس' : 'Size'}</div>
+            <div class="size-picker">${sizeButtons}</div>
+          ` : ''}
+          <div class="qty-row">
+            <div class="detail-section-label">${currentLang === 'ar' ? 'الكمية' : 'Quantity'}</div>
+            <div class="qty-control">
+              <button class="qty-btn" onclick="changeQty(-1)">−</button>
+              <span class="qty-num" id="detail-qty">${detailQty}</span>
+              <button class="qty-btn" onclick="changeQty(1)">+</button>
+            </div>
+          </div>
+          <div class="detail-cta-row">
+            <button class="btn-primary" onclick="showPage('contact')" style="width:100%;justify-content:center;">
+              📩 ${currentLang === 'ar' ? 'اطلب هذا المنتج' : 'Order This Product'}
+            </button>
+          </div>
+          <div class="detail-features">
+            <div class="detail-section-label" style="margin-bottom:16px">
+              ${currentLang === 'ar' ? 'مميزات المنتج' : 'Product Features'}
+            </div>
+            <div class="feature-list">${features}</div>
+          </div>
+        </div>`;
+    }
+
+    function detailSelectColor(productId, colorIndex) {
+      selectedColors[productId] = colorIndex;
+      renderDetailPage(productId);
+    }
+
+    function detailSelectSize(productId, size) {
+      selectedSizes[productId] = size;
+      renderDetailPage(productId);
+    }
+
+    function changeQty(delta) {
+      detailQty = Math.max(1, Math.min(20, detailQty + delta));
+      const el = document.getElementById('detail-qty');
+      if (el) el.textContent = detailQty;
+    }
+
+    function submitOrder() {
+      const name = document.getElementById('f-name').value.trim();
+      const phone = document.getElementById('f-phone').value.trim();
+      const city = document.getElementById('f-city').value.trim();
+      const prod = document.getElementById('f-product').value;
+      if (!name || !phone || !city || !prod) {
+        alert(currentLang === 'ar'
+          ? 'الرجاء تعبئة الحقول الإلزامية (الاسم، الهاتف، المنطقة، المنتج)'
+          : 'Please fill required fields (name, phone, area, product)');
+        return;
+      }
+      const btn = document.getElementById('submit-btn');
+      btn.disabled = true; btn.style.opacity = '0.7';
+      setTimeout(() => {
+        document.getElementById('success-msg').classList.add('show');
+        btn.style.display = 'none';
+        ['f-name', 'f-phone', 'f-city', 'f-address', 'f-notes'].forEach(id => document.getElementById(id).value = '');
+        document.getElementById('f-product').value = '';
+        document.getElementById('f-color').value = '';
+        document.getElementById('f-size').value = '';
+        document.getElementById('f-qty').value = '1';
+      }, 800);
+    }
+
+    function toggleMenu() {
+      document.getElementById('hamburger').classList.toggle('open');
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('open');
+      document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+    }
+
+    window.addEventListener('scroll', () => {
+      document.getElementById('site-header').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    let revealObserver;
+    function setupRevealObserver() {
+      if (revealObserver) revealObserver.disconnect();
+      revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); revealObserver.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal:not(.revealed)').forEach(el => revealObserver.observe(el));
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderHomeProducts();
+      setupRevealObserver();
+      applyLang();
+      document.querySelectorAll('[data-ar-placeholder]').forEach(el => {
+        el.placeholder = el.getAttribute('data-ar-placeholder');
+      });
+    });
+  </script>
+</body>
+
+</html>
